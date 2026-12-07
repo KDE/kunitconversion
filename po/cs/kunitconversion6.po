@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: libconversion\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-19 08:08+0000\n"
-"PO-Revision-Date: 2026-12-02 22:40+0100\n"
+"PO-Revision-Date: 2026-12-07 01:05+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -223,7 +223,7 @@ msgstr "gradiány"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "grad;gradian;gradians;grade;gon"
-msgstr ""
+msgstr "grad;gradián;gradiány;stupeň;gon"
 
 #: angle.cpp:76
 #, kde-format
@@ -256,7 +256,7 @@ msgstr "úhlové minuty"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "minute of arc;MOA;arcminute;minute;'"
-msgstr ""
+msgstr "oblouková minuta;MOA;oblouková minuta;minuta;'"
 
 #: angle.cpp:86
 #, kde-format
@@ -289,7 +289,7 @@ msgstr "úhlové sekundy"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "second of arc;arcsecond;second;\""
-msgstr ""
+msgstr "sekunda oblouková;oblouková sekunda;sekunda;\""
 
 #: angle.cpp:96
 #, kde-format
@@ -382,7 +382,7 @@ msgstr "zettametry čtvereční"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "square zettameter;square zettameters;Zm²;Zm/-2;Zm^2;Zm2"
-msgstr ""
+msgstr "zetametr čtvereční;zetametry čtvereční;Zm²;Zm/-2;Zm^2;Zm2"
 
 #: area.cpp:56
 #, kde-format
@@ -415,7 +415,7 @@ msgstr "exametry čtvereční"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "square exameter;square exameters;Em²;Em/-2;Em^2;Em2"
-msgstr ""
+msgstr "čtvereční exametr;čtvereční exametry;Em²;Em/-2;Em^2;Em2"
 
 #: area.cpp:66
 #, kde-format
@@ -448,7 +448,7 @@ msgstr "čtvereční petametry"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "square petameter;square petameters;Pm²;Pm/-2;Pm^2;Pm2"
-msgstr ""
+msgstr "petametr čtvereční;petametry čtvereční;Pm²;Pm/-2;Pm^2;Pm2"
 
 #: area.cpp:76
 #, kde-format
@@ -481,7 +481,7 @@ msgstr "terametry čtvereční"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "square terameter;square terameters;Tm²;Tm/-2;Tm^2;Tm2"
-msgstr ""
+msgstr "čtvereční terametr;čtvereční terametry;Tm²;Tm/-2;Tm^2;Tm2"
 
 #: area.cpp:86
 #, kde-format
@@ -514,7 +514,7 @@ msgstr "gigametry čtvereční"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "square gigameter;square gigameters;Gm²;Gm/-2;Gm^2;Gm2"
-msgstr ""
+msgstr "gigametr čtvereční;gigametry čtvereční;Gm²;Gm/-2;Gm^2;Gm2"
 
 #: area.cpp:96
 #, kde-format
@@ -547,7 +547,7 @@ msgstr "megametry čtvereční"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "square megameter;square megameters;Mm²;Mm/-2;Mm^2;Mm2"
-msgstr ""
+msgstr "čtvereční megametr;čtvereční megametry;Mm²;Mm/-2;Mm^2;Mm2"
 
 #: area.cpp:106
 #, kde-format
@@ -615,6 +615,7 @@ msgctxt "unit synonyms for matching user input"
 msgid ""
 "square hectometer;square hectometers;hm²;hm/-2;hm^2;hm2;hectare;hectares"
 msgstr ""
+"hektometr čtvereční;hektometry čtvereční;hm²;hm/-2;hm^2;hm2;hektar;hektary"
 
 #: area.cpp:126
 #, kde-format
@@ -647,7 +648,7 @@ msgstr "dekametry čtvereční"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "square decameter;square decameters;dam²;dam/-2;dam^2;dam2"
-msgstr ""
+msgstr "čtvereční dekametr;čtvereční dekametry;dam²;dam/-2;dam^2;dam2"
 
 #: area.cpp:136
 #, kde-format
@@ -713,7 +714,7 @@ msgstr "decimetry čtvereční"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "square decimeter;square decimeters;dm²;dm/-2;dm^2;dm2"
-msgstr ""
+msgstr "decimetrový čtvereční;decimetrové čtvereční;dm²;dm/-2;dm^2;dm2"
 
 #: area.cpp:156
 #, kde-format
@@ -845,7 +846,7 @@ msgstr "nanometry čtvereční"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "square nanometer;square nanometers;nm²;nm/-2;nm^2;nm2"
-msgstr ""
+msgstr "nanometr čtvereční;nanometry čtvereční;nm²;nm/-2;nm^2;nm2"
 
 #: area.cpp:196
 #, kde-format
@@ -878,7 +879,7 @@ msgstr "pikometry čtvereční"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "square picometer;square picometers;pm²;pm/-2;pm^2;pm2"
-msgstr ""
+msgstr "pikometr čtvereční;pikometry čtvereční;pm²;pm/-2;pm^2;pm2"
 
 #: area.cpp:206
 #, kde-format
@@ -911,7 +912,7 @@ msgstr "femtometry čtvereční"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "square femtometer;square femtometers;fm²;fm/-2;fm^2;fm2"
-msgstr ""
+msgstr "femtometr čtvereční;femtometry čtvereční;fm²;fm/-2;fm^2;fm2"
 
 #: area.cpp:216
 #, kde-format
@@ -944,7 +945,7 @@ msgstr "attometry čtvereční"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "square attometer;square attometers;am²;am/-2;am^2;am2"
-msgstr ""
+msgstr "attometr čtvereční;attometry čtvereční;am²;am/-2;am²;am2"
 
 #: area.cpp:226
 #, kde-format
@@ -977,7 +978,7 @@ msgstr "zeptometry čtvereční"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "square zeptometer;square zeptometers;zm²;zm/-2;zm^2;zm2"
-msgstr ""
+msgstr "zeptometr čtvereční; čtvereční zeptometry;zm²;zm/-2;zm^2;zm2"
 
 #: area.cpp:236
 #, kde-format
@@ -1010,7 +1011,7 @@ msgstr "yoktometry čtvereční"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "square yoctometer;square yoctometers;ym²;ym/-2;ym^2;ym2"
-msgstr ""
+msgstr "yoctometr čtvereční; čtvereční yoctometry;ym²;ym/-2;ym²;ym2"
 
 #: area.cpp:246
 #, kde-format
@@ -1079,6 +1080,8 @@ msgid ""
 "square foot;square feet;ft²;ft2;ft^2;square ft;sq foot;sq ft;sq feet;feet²;"
 "feet2;feet^2"
 msgstr ""
+"čtvereční stopa;čtvereční stopy;ft2;ft^2;square ft;sq foot;sq ft;sq feet;"
+"feet²;feet2;feet^2"
 
 #: area.cpp:266
 #, kde-format
@@ -1114,6 +1117,8 @@ msgid ""
 "square inch;square inches;in²;in2;in^2;square inch;square in;sq inches;sq "
 "inch;sq in;inch²;inch2;inch^2"
 msgstr ""
+"čtvereční palec;čtvereční palce;in²;in2;in^2;čtvereční palec;square in;sq "
+"inches;sq inch;sq in;inch²;inch2;inch^2"
 
 #: area.cpp:276
 #, kde-format
@@ -1149,6 +1154,8 @@ msgid ""
 "square mile;square miles;mi²;mi2;mi^2;square mi;sq miles;sq mile;sq mi;mile²;"
 "mile2;mile^2"
 msgstr ""
+"čtvereční míle;čtvereční míle; mi²; mi2; mi^2;mi²;mi2;mi^2;square mi;sq "
+"miles;sq mile;sq mi;mile²;mile2;mile^2"
 
 #: area.cpp:286
 #, kde-format
@@ -1173,7 +1180,7 @@ msgstr "Binární data"
 #: binary_data.cpp:44
 #, kde-format
 msgid "Binary Data Size"
-msgstr ""
+msgstr "Velikost binárních dat"
 
 #: binary_data.cpp:46
 #, kde-format
@@ -1191,28 +1198,28 @@ msgstr "YiB"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "yobibytes"
-msgstr ""
+msgstr "yobibajty"
 
 #: binary_data.cpp:53
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "YiB;yobibyte;yobibytes"
-msgstr ""
+msgstr "YiB;yobibajt;yobibajty"
 
 #: binary_data.cpp:55
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 yobibytes"
-msgstr ""
+msgstr "%1 yobibajty"
 
 #: binary_data.cpp:56
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 yobibyte"
 msgid_plural "%1 yobibytes"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 yobibajt"
+msgstr[1] "%1 yobibajty"
+msgstr[2] "%1 yobibajtů"
 
 #: binary_data.cpp:61
 #, kde-format
@@ -1224,28 +1231,28 @@ msgstr "Yib"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "yobibits"
-msgstr ""
+msgstr "yobibity"
 
 #: binary_data.cpp:63
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "Yib;yobibit;yobibits"
-msgstr ""
+msgstr "Yib;yobibit;yobibity"
 
 #: binary_data.cpp:65
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 yobibits"
-msgstr ""
+msgstr "%1 yobibity"
 
 #: binary_data.cpp:66
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 yobibit"
 msgid_plural "%1 yobibits"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 yobibit"
+msgstr[1] "%1 yobibity"
+msgstr[2] "%1 yobibitů"
 
 #: binary_data.cpp:71
 #, kde-format
@@ -1257,28 +1264,28 @@ msgstr "YB"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "yottabytes"
-msgstr ""
+msgstr "yottabajty"
 
 #: binary_data.cpp:73
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "YB;yottabyte;yottabytes"
-msgstr ""
+msgstr "YB;yottabajt;yottabajty"
 
 #: binary_data.cpp:75
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 yottabytes"
-msgstr ""
+msgstr "%1 yottabajty"
 
 #: binary_data.cpp:76
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 yottabyte"
 msgid_plural "%1 yottabytes"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 yottabajt"
+msgstr[1] "%1 yottabajty"
+msgstr[2] "%1 yottabajtů"
 
 #: binary_data.cpp:81
 #, kde-format
@@ -1290,28 +1297,28 @@ msgstr "Yb"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "yottabits"
-msgstr ""
+msgstr "yottabity"
 
 #: binary_data.cpp:83
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "Yb;yottabit;yottabits"
-msgstr ""
+msgstr "Yb;yottabit;yottabity"
 
 #: binary_data.cpp:85
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 yottabits"
-msgstr ""
+msgstr "%1 yottabity"
 
 #: binary_data.cpp:86
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 yottabit"
 msgid_plural "%1 yottabits"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 yottabit"
+msgstr[1] "%1 yottabity"
+msgstr[2] "%1 yottabitů"
 
 #: binary_data.cpp:91
 #, kde-format
@@ -1323,28 +1330,28 @@ msgstr "ZiB"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "zebibytes"
-msgstr ""
+msgstr "zebibajty"
 
 #: binary_data.cpp:93
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "ZiB;zebibyte;zebibytes"
-msgstr ""
+msgstr "ZiB;zebibajt;zebibajty"
 
 #: binary_data.cpp:95
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 zebibytes"
-msgstr ""
+msgstr "%1 zebibajty"
 
 #: binary_data.cpp:96
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 zebibyte"
 msgid_plural "%1 zebibytes"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 zebibajt"
+msgstr[1] "%1 zebibajty"
+msgstr[2] "%1 zebibajtů"
 
 #: binary_data.cpp:101
 #, kde-format
@@ -1356,28 +1363,28 @@ msgstr "Zib"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "zebibits"
-msgstr ""
+msgstr "zebibity"
 
 #: binary_data.cpp:103
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "Zib;zebibit;zebibits"
-msgstr ""
+msgstr "Zib;zebibit;zebibity"
 
 #: binary_data.cpp:105
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 zebibits"
-msgstr ""
+msgstr "%1 zebibity"
 
 #: binary_data.cpp:106
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 zebibit"
 msgid_plural "%1 zebibits"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 zebibit"
+msgstr[1] "%1 zebibity"
+msgstr[2] "%1 zebibitů"
 
 #: binary_data.cpp:111
 #, kde-format
@@ -1389,28 +1396,28 @@ msgstr "ZB"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "zettabytes"
-msgstr ""
+msgstr "zettabajty"
 
 #: binary_data.cpp:113
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "ZB;zettabyte;zettabytes"
-msgstr ""
+msgstr "ZB;zettabajt;zettabajty"
 
 #: binary_data.cpp:115
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 zettabytes"
-msgstr ""
+msgstr "%1 zettabajty"
 
 #: binary_data.cpp:116
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 zettabyte"
 msgid_plural "%1 zettabytes"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 zettabajt"
+msgstr[1] "%1 zettabajty"
+msgstr[2] "%1 zettabajtů"
 
 #: binary_data.cpp:121
 #, kde-format
@@ -1422,7 +1429,7 @@ msgstr "Zb"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "zettabits"
-msgstr ""
+msgstr "zettabity"
 
 #: binary_data.cpp:123
 #, kde-format
