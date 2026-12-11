@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: libconversion\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-19 08:08+0000\n"
-"PO-Revision-Date: 2026-12-09 23:23+0100\n"
+"PO-Revision-Date: 2026-12-11 00:42+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -9434,28 +9434,28 @@ msgstr "články"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "link;links"
-msgstr ""
+msgstr "článek;články"
 
 #: length.cpp:349
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 links"
-msgstr ""
+msgstr "%1 články"
 
 #: length.cpp:350
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 link"
 msgid_plural "%1 links"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 článek"
+msgstr[1] "%1 články"
+msgstr[2] "%1 článků"
 
 #: length.cpp:355
 #, kde-format
 msgctxt "length unit symbol"
 msgid "ch"
-msgstr ""
+msgstr "ch"
 
 #: length.cpp:356
 #, kde-format
@@ -9467,28 +9467,28 @@ msgstr "řetězy"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "chain;chains"
-msgstr ""
+msgstr "řetěz;řetězy"
 
 #: length.cpp:359
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 chains"
-msgstr ""
+msgstr "%1 řetězy"
 
 #: length.cpp:360
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 chain"
 msgid_plural "%1 chains"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 řetěz"
+msgstr[1] "%1 řetězy"
+msgstr[2] "%1 řetězů"
 
 #: length.cpp:364
 #, kde-format
 msgctxt "length unit symbol"
 msgid "fu"
-msgstr ""
+msgstr "fu"
 
 #: length.cpp:365
 #, kde-format
@@ -9500,22 +9500,22 @@ msgstr "furlongy"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "furlong;furlongs"
-msgstr ""
+msgstr "furlong;furlongy"
 
 #: length.cpp:368
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 furlongs"
-msgstr ""
+msgstr "%1 furlongy"
 
 #: length.cpp:369
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 furlong"
 msgid_plural "%1 furlongs"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 furlong"
+msgstr[1] "%1 furlongy"
+msgstr[2] "%1 furlongů"
 
 #: length.cpp:374
 #, kde-format
@@ -9533,28 +9533,28 @@ msgstr "sáh"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "fathom;fathoms"
-msgstr ""
+msgstr "sáh;sáhy"
 
 #: length.cpp:378
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 fathoms"
-msgstr ""
+msgstr "%1 sáhy"
 
 #: length.cpp:379
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 fathom"
 msgid_plural "%1 fathoms"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 sáh"
+msgstr[1] "%1 sáhy"
+msgstr[2] "%1 sáhů"
 
 #: length.cpp:384
 #, kde-format
 msgctxt "length unit symbol"
 msgid "r/p/p"
-msgstr ""
+msgstr "r/p/p"
 
 #: length.cpp:385
 #, kde-format
@@ -9566,22 +9566,22 @@ msgstr "tyče/pruty/hůlky"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "rod;rods;perch;perches;pole;poles"
-msgstr ""
+msgstr "tyč;tyče;prut;pruty;hůlka;hůlky"
 
 #: length.cpp:388
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 rods/perches/poles"
-msgstr ""
+msgstr "%1 tyče/pruty/hůlky"
 
 #: length.cpp:389
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 rod/perch/pole"
 msgid_plural "%1 rods/perches/poles"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 tyč/prut/hůlka"
+msgstr[1] "%1 tyče/pruty/hůlky"
+msgstr[2] "%1 tyčí/prutů/hůlek"
 
 #: mass.cpp:18
 #, kde-format
@@ -9610,7 +9610,7 @@ msgstr "yottagramy"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "yottagram;yottagrams;Yg"
-msgstr ""
+msgstr "yottagram;yottagramy;Yg"
 
 #: mass.cpp:29
 #, kde-format
@@ -9643,7 +9643,7 @@ msgstr "zettagramy"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "zettagram;zettagrams;Zg"
-msgstr ""
+msgstr "zettagram;zettagramy;Zg"
 
 #: mass.cpp:39
 #, kde-format
@@ -9676,7 +9676,7 @@ msgstr "exagramy"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "exagram;exagrams;Eg"
-msgstr ""
+msgstr "exagram;exagramy;Eg"
 
 #: mass.cpp:49
 #, kde-format
@@ -9709,7 +9709,7 @@ msgstr "petagramy"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "petagram;petagrams;Pg"
-msgstr ""
+msgstr "petagram;petagramy;Pg"
 
 #: mass.cpp:59
 #, kde-format
@@ -9742,7 +9742,7 @@ msgstr "teragramy"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "teragram;teragrams;Tg"
-msgstr ""
+msgstr "teragram;teragramy;Tg"
 
 #: mass.cpp:69
 #, kde-format
@@ -9775,7 +9775,7 @@ msgstr "gigagramy"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "gigagram;gigagrams;Gg"
-msgstr ""
+msgstr "gigagram;gigagramy;Gg"
 
 #: mass.cpp:79
 #, kde-format
@@ -9808,7 +9808,7 @@ msgstr "megagramy"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "megagram;megagrams;Mg"
-msgstr ""
+msgstr "megagram;megagramy;Mg"
 
 #: mass.cpp:89
 #, kde-format
@@ -9841,7 +9841,7 @@ msgstr "kilogramy"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "kilogram;kilograms;kg"
-msgstr ""
+msgstr "kilogram;kilogramy;kg"
 
 #: mass.cpp:99
 #, kde-format
@@ -9874,7 +9874,7 @@ msgstr "hektogramy"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "hectogram;hectograms;hg"
-msgstr ""
+msgstr "hektogram;hektogramy;hg"
 
 #: mass.cpp:109
 #, kde-format
@@ -9907,7 +9907,7 @@ msgstr "dekagramy"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "decagram;decagrams;dag"
-msgstr ""
+msgstr "dekagram;dekagramy;dag"
 
 #: mass.cpp:119
 #, kde-format
@@ -9940,7 +9940,7 @@ msgstr "gramy"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "gram;grams;g"
-msgstr ""
+msgstr "gram;gramy;g"
 
 #: mass.cpp:129
 #, kde-format
@@ -9973,7 +9973,7 @@ msgstr "decigramy"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "decigram;decigrams;dg"
-msgstr ""
+msgstr "decigram;decigramy;dg"
 
 #: mass.cpp:139
 #, kde-format
@@ -10006,7 +10006,7 @@ msgstr "centigramy"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "centigram;centigrams;cg"
-msgstr ""
+msgstr "centigram;centigramy;cg"
 
 #: mass.cpp:149
 #, kde-format
@@ -10039,7 +10039,7 @@ msgstr "miligramy"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "milligram;milligrams;mg"
-msgstr ""
+msgstr "milligram;milligramy;mg"
 
 #: mass.cpp:159
 #, kde-format
@@ -10066,28 +10066,28 @@ msgstr "µg"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "micrograms"
-msgstr ""
+msgstr "mikrogramy"
 
 #: mass.cpp:167
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "microgram;micrograms;µg;ug"
-msgstr ""
+msgstr "mikrogram;mikrogramy;µg;ug"
 
 #: mass.cpp:169
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 micrograms"
-msgstr ""
+msgstr "%1 mikrogramy"
 
 #: mass.cpp:170
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 microgram"
 msgid_plural "%1 micrograms"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 mikrogram"
+msgstr[1] "%1 mikrogramy"
+msgstr[2] "%1 mikrogramů"
 
 #: mass.cpp:175
 #, kde-format
@@ -10099,28 +10099,28 @@ msgstr "ng"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "nanograms"
-msgstr ""
+msgstr "nanogramy"
 
 #: mass.cpp:177
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "nanogram;nanograms;ng"
-msgstr ""
+msgstr "nanogram;nanogramy;ng"
 
 #: mass.cpp:179
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 nanograms"
-msgstr ""
+msgstr "%1 nanogramy"
 
 #: mass.cpp:180
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 nanogram"
 msgid_plural "%1 nanograms"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 nanogram"
+msgstr[1] "%1 nanogramy"
+msgstr[2] "%1 nanogramů"
 
 #: mass.cpp:185
 #, kde-format
@@ -10132,28 +10132,28 @@ msgstr "pg"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "picograms"
-msgstr ""
+msgstr "pikogramy"
 
 #: mass.cpp:187
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "picogram;picograms;pg"
-msgstr ""
+msgstr "pikogram;pikogramy;pg"
 
 #: mass.cpp:189
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 picograms"
-msgstr ""
+msgstr "%1 pikogramy"
 
 #: mass.cpp:190
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 picogram"
 msgid_plural "%1 picograms"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 pikogram"
+msgstr[1] "%1 pikogramy"
+msgstr[2] "%1 pikogramů"
 
 #: mass.cpp:195
 #, kde-format
@@ -10165,28 +10165,28 @@ msgstr "fg"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "femtograms"
-msgstr ""
+msgstr "femtogramy"
 
 #: mass.cpp:197
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "femtogram;femtograms;fg"
-msgstr ""
+msgstr "femtogram;femtogramy;fg"
 
 #: mass.cpp:199
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 femtograms"
-msgstr ""
+msgstr "%1 femtogramy"
 
 #: mass.cpp:200
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 femtogram"
 msgid_plural "%1 femtograms"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 femtogram"
+msgstr[1] "%1 femtogramy"
+msgstr[2] "%1 femtogramů"
 
 #: mass.cpp:205
 #, kde-format
@@ -10198,28 +10198,28 @@ msgstr "ag"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "attograms"
-msgstr ""
+msgstr "attogramy"
 
 #: mass.cpp:207
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "attogram;attograms;ag"
-msgstr ""
+msgstr "attogram;attogramy;ag"
 
 #: mass.cpp:209
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 attograms"
-msgstr ""
+msgstr "%1 attogramy"
 
 #: mass.cpp:210
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 attogram"
 msgid_plural "%1 attograms"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 attogram"
+msgstr[1] "%1 attogramy"
+msgstr[2] "%1 attogramů"
 
 #: mass.cpp:215
 #, kde-format
@@ -10231,28 +10231,28 @@ msgstr "zg"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "zeptograms"
-msgstr ""
+msgstr "zeptogramy"
 
 #: mass.cpp:217
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "zeptogram;zeptograms;zg"
-msgstr ""
+msgstr "zeptogram;zeptogramy;zg"
 
 #: mass.cpp:219
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 zeptograms"
-msgstr ""
+msgstr "%1 zeptogramy"
 
 #: mass.cpp:220
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 zeptogram"
 msgid_plural "%1 zeptograms"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 zeptogram"
+msgstr[1] "%1 zeptogramy"
+msgstr[2] "%1 zeptogramů"
 
 #: mass.cpp:225
 #, kde-format
@@ -10264,28 +10264,28 @@ msgstr "yg"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "yoctograms"
-msgstr ""
+msgstr "yoktogramy"
 
 #: mass.cpp:227
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "yoctogram;yoctograms;yg"
-msgstr ""
+msgstr "yoktogram;yoktogramy;yg"
 
 #: mass.cpp:229
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 yoctograms"
-msgstr ""
+msgstr "%1 yoktogramy"
 
 #: mass.cpp:230
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 yoctogram"
 msgid_plural "%1 yoctograms"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 yoktogram"
+msgstr[1] "%1 yoktogramy"
+msgstr[2] "%1 yoktogramy"
 
 #: mass.cpp:235
 #, kde-format
@@ -10303,7 +10303,7 @@ msgstr "tuny"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "ton;tons;t;tonne;tonnes"
-msgstr ""
+msgstr "ton;tony;t"
 
 #: mass.cpp:239
 #, kde-format
@@ -10336,7 +10336,7 @@ msgstr "karáty"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "carat;carats;CD;ct"
-msgstr ""
+msgstr "karát;karáty;CD;ct"
 
 #: mass.cpp:250
 #, kde-format
@@ -10369,7 +10369,7 @@ msgstr "libry"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "pound;pounds;lb;lbs"
-msgstr ""
+msgstr "libra;libry;lb;lbs"
 
 #: mass.cpp:261
 #, kde-format
@@ -10402,7 +10402,7 @@ msgstr "unce"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "ounce;ounces;oz"
-msgstr ""
+msgstr "unce;oz"
 
 #: mass.cpp:272
 #, kde-format
@@ -10435,7 +10435,7 @@ msgstr "trojské unce"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "troy ounce;troy ounces;t oz"
-msgstr ""
+msgstr "trojská unce;trojské unce;t oz"
 
 #: mass.cpp:282
 #, kde-format
@@ -10468,19 +10468,19 @@ msgstr "kN"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "kilonewton"
-msgstr ""
+msgstr "kilonewton"
 
 #: mass.cpp:301
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "kilonewton;kilonewton;kN"
-msgstr ""
+msgstr "kilonewton;kilonewtony;kN"
 
 #: mass.cpp:303
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 kilonewton"
-msgstr ""
+msgstr "%1 kilonewton"
 
 #: mass.cpp:309
 #, kde-format
@@ -10492,28 +10492,28 @@ msgstr "st"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "stone"
-msgstr ""
+msgstr "kámen"
 
 #: mass.cpp:311
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "stone;st"
-msgstr ""
+msgstr "kámen;st"
 
 #: mass.cpp:313
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 stone"
-msgstr ""
+msgstr "%1 kámen"
 
 #: mass.cpp:314
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 stone"
 msgid_plural "%1 stone"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 kámen"
+msgstr[1] "%1 kameny"
+msgstr[2] "%1 kamenů"
 
 #: permeability.cpp:16
 #, kde-format
@@ -10530,67 +10530,67 @@ msgstr "%1 %2"
 #, kde-format
 msgctxt "volume unit symbol"
 msgid "Darcy"
-msgstr ""
+msgstr "Darcy"
 
 #: permeability.cpp:24
 #, kde-format
 msgctxt "unit description in lists"
 msgid "Darcy"
-msgstr ""
+msgstr "Darcy"
 
 #: permeability.cpp:25
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "Darcy;Darcys;Dar;Darc"
-msgstr ""
+msgstr "Darcy;Darcys;Dar;Darc"
 
 #: permeability.cpp:27
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 Darcy"
-msgstr ""
+msgstr "%1 Darcy"
 
 #: permeability.cpp:28
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 Darcy"
 msgid_plural "%1 Darcys"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 Darcy"
+msgstr[1] "%1 Darcys"
+msgstr[2] "%1 Darcys"
 
 #: permeability.cpp:33
 #, kde-format
 msgctxt "volume unit symbol"
 msgid "mDarcy"
-msgstr ""
+msgstr "mDarcy"
 
 #: permeability.cpp:34
 #, kde-format
 msgctxt "unit description in lists"
 msgid "Milli-Darcy"
-msgstr ""
+msgstr "Milli-Darcy"
 
 #: permeability.cpp:35
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "Milli-Darcy;MilliDarcy;MilliDar;mDarcy;mDar;mDarc"
-msgstr ""
+msgstr "Milli-Darcy;MilliDarcy;MilliDar;mDarcy;mDar;mDarc"
 
 #: permeability.cpp:37
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 Milli-Darcy"
-msgstr ""
+msgstr "%1 Milli-Darcy"
 
 #: permeability.cpp:38
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 Milli-Darcy"
 msgid_plural "%1 Milli-Darcys"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 Milli-Darcy"
+msgstr[1] "%1 Milli-Darcys"
+msgstr[2] "%1 Milli-Darcys"
 
 #: permeability.cpp:43
 #, kde-format
@@ -10608,7 +10608,7 @@ msgstr "mikrometry čtvereční"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "Permeability;Pµm²;Pµm^2;Pµm2;PSquare µm;squaremicrometers"
-msgstr ""
+msgstr "Propustnost;Pµm²;Pµm²;Pµm²;PSquare µm;mikrometry čtvereční"
 
 #: permeability.cpp:47
 #, kde-format
@@ -10646,28 +10646,28 @@ msgstr "YW"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "yottawatts"
-msgstr ""
+msgstr "yottawatty"
 
 #: power.cpp:58
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "yottawatt;yottawatts;YW"
-msgstr ""
+msgstr "yottawatt;yottawatty;YW"
 
 #: power.cpp:60
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 yottawatts"
-msgstr ""
+msgstr "%1 yottawatty"
 
 #: power.cpp:61
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 yottawatt"
 msgid_plural "%1 yottawatts"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 yottawatt"
+msgstr[1] "%1 yottawatty"
+msgstr[2] "%1 yottawattů"
 
 #: power.cpp:66
 #, kde-format
@@ -10679,28 +10679,28 @@ msgstr "ZW"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "zettawatts"
-msgstr ""
+msgstr "zettawatty"
 
 #: power.cpp:68
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "zettawatt;zettawatts;ZW"
-msgstr ""
+msgstr "zettawatt;zettawatty;ZW"
 
 #: power.cpp:70
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 zettawatts"
-msgstr ""
+msgstr "%1 zettawatty"
 
 #: power.cpp:71
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 zettawatt"
 msgid_plural "%1 zettawatts"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 zettawatt"
+msgstr[1] "%1 zettawatty"
+msgstr[2] "%1 zettawattů"
 
 #: power.cpp:76
 #, kde-format
@@ -10712,28 +10712,28 @@ msgstr "EW"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "exawatts"
-msgstr ""
+msgstr "exawatty"
 
 #: power.cpp:78
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "exawatt;exawatts;EW"
-msgstr ""
+msgstr "exawatt;exawatty;EW"
 
 #: power.cpp:80
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 exawatts"
-msgstr ""
+msgstr "%1 exawatty"
 
 #: power.cpp:81
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 exawatt"
 msgid_plural "%1 exawatts"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 exawatt"
+msgstr[1] "%1 exawatty"
+msgstr[2] "%1 exawattů"
 
 #: power.cpp:86
 #, kde-format
@@ -10745,28 +10745,28 @@ msgstr "PW"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "petawatts"
-msgstr ""
+msgstr "petawatty"
 
 #: power.cpp:88
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "petawatt;petawatts;PW"
-msgstr ""
+msgstr "petawatt;petawatty;PW"
 
 #: power.cpp:90
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 petawatts"
-msgstr ""
+msgstr "%1 petawatty"
 
 #: power.cpp:91
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 petawatt"
 msgid_plural "%1 petawatts"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 petawatt"
+msgstr[1] "%1 petawatty"
+msgstr[2] "%1 petawattů"
 
 #: power.cpp:96
 #, kde-format
@@ -10778,28 +10778,28 @@ msgstr "TW"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "terawatts"
-msgstr ""
+msgstr "terawatty"
 
 #: power.cpp:98
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "terawatt;terawatts;TW"
-msgstr ""
+msgstr "terawatt;terawatty;TW"
 
 #: power.cpp:100
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 terawatts"
-msgstr ""
+msgstr "%1 terawatty"
 
 #: power.cpp:101
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 terawatt"
 msgid_plural "%1 terawatts"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 terawatt"
+msgstr[1] "%1 terawatty"
+msgstr[2] "%1 terawattů"
 
 #: power.cpp:106
 #, kde-format
@@ -10811,28 +10811,28 @@ msgstr "GW"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "gigawatts"
-msgstr ""
+msgstr "gigawatty"
 
 #: power.cpp:108
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "gigawatt;gigawatts;GW"
-msgstr ""
+msgstr "gigawatt;gigawatty;GW"
 
 #: power.cpp:110
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 gigawatts"
-msgstr ""
+msgstr "%1 gigawatty"
 
 #: power.cpp:111
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 gigawatt"
 msgid_plural "%1 gigawatts"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 gigawatt"
+msgstr[1] "%1 gigawatty"
+msgstr[2] "%1 gigawattů"
 
 #: power.cpp:116
 #, kde-format
@@ -10844,28 +10844,28 @@ msgstr "MW"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "megawatts"
-msgstr ""
+msgstr "megawatty"
 
 #: power.cpp:118
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "megawatt;megawatts;MW"
-msgstr ""
+msgstr "megawatt;megawatty;MW"
 
 #: power.cpp:120
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 megawatts"
-msgstr ""
+msgstr "%1 megawatty"
 
 #: power.cpp:121
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 megawatt"
 msgid_plural "%1 megawatts"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 megawatt"
+msgstr[1] "%1 megawatty"
+msgstr[2] "%1 megawattů"
 
 #: power.cpp:126
 #, kde-format
@@ -10883,7 +10883,7 @@ msgstr "kilowatty"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "kilowatt;kilowatts;kW"
-msgstr ""
+msgstr "kilowatt;kilowatty;kW"
 
 #: power.cpp:130
 #, kde-format
@@ -10910,28 +10910,28 @@ msgstr "hW"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "hectowatts"
-msgstr ""
+msgstr "hektowatty"
 
 #: power.cpp:138
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "hectowatt;hectowatts;hW"
-msgstr ""
+msgstr "hektowatt;hektowatty;hW"
 
 #: power.cpp:140
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 hectowatts"
-msgstr ""
+msgstr "%1 hektowatty"
 
 #: power.cpp:141
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 hectowatt"
 msgid_plural "%1 hectowatts"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 hektowatt"
+msgstr[1] "%1 hektowatty"
+msgstr[2] "%1 hektowatty"
 
 #: power.cpp:146
 #, kde-format
@@ -10943,28 +10943,28 @@ msgstr "daW"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "decawatts"
-msgstr ""
+msgstr "dekawatty"
 
 #: power.cpp:148
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "decawatt;decawatts;daW"
-msgstr ""
+msgstr "dekawatt;dekawatty;daW"
 
 #: power.cpp:150
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 decawatts"
-msgstr ""
+msgstr "%1 dekawatty"
 
 #: power.cpp:151
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 decawatt"
 msgid_plural "%1 decawatts"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 dekawatt"
+msgstr[1] "%1 dekawatty"
+msgstr[2] "%1 dekawattů"
 
 #: power.cpp:156
 #, kde-format
@@ -10982,7 +10982,7 @@ msgstr "watty"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "watt;watts;W"
-msgstr ""
+msgstr "watt;watty;W"
 
 #: power.cpp:160
 #, kde-format
@@ -11009,28 +11009,28 @@ msgstr "dW"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "deciwatts"
-msgstr ""
+msgstr "deciwatty"
 
 #: power.cpp:168
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "deciwatt;deciwatts;dW"
-msgstr ""
+msgstr "deciwatt;deciwatty;dW"
 
 #: power.cpp:170
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 deciwatts"
-msgstr ""
+msgstr "%1 deciwatty"
 
 #: power.cpp:171
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 deciwatt"
 msgid_plural "%1 deciwatts"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 deciwatt"
+msgstr[1] "%1 deciwatty"
+msgstr[2] "%1 deciwattů"
 
 #: power.cpp:176
 #, kde-format
@@ -11042,28 +11042,28 @@ msgstr "cW"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "centiwatts"
-msgstr ""
+msgstr "centiwatty"
 
 #: power.cpp:178
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "centiwatt;centiwatts;cW"
-msgstr ""
+msgstr "centiwatt;centiwatty;cW"
 
 #: power.cpp:180
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 centiwatts"
-msgstr ""
+msgstr "%1 centiwatty"
 
 #: power.cpp:181
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 centiwatt"
 msgid_plural "%1 centiwatts"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 centiwatt"
+msgstr[1] "%1 centiwatty"
+msgstr[2] "%1 centiwattů"
 
 #: power.cpp:186
 #, kde-format
@@ -11075,28 +11075,28 @@ msgstr "mW"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "milliwatts"
-msgstr ""
+msgstr "milliwatty"
 
 #: power.cpp:188
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "milliwatt;milliwatts;mW"
-msgstr ""
+msgstr "milliwatt;milliwatty;mW"
 
 #: power.cpp:190
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 milliwatts"
-msgstr ""
+msgstr "%1 milliwatty"
 
 #: power.cpp:191
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 milliwatt"
 msgid_plural "%1 milliwatts"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 milliwatt"
+msgstr[1] "%1 milliwatty"
+msgstr[2] "%1 milliwattů"
 
 #: power.cpp:196
 #, kde-format
@@ -11108,28 +11108,28 @@ msgstr "µW"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "microwatts"
-msgstr ""
+msgstr "mikrowatty"
 
 #: power.cpp:198
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "microwatt;microwatts;µW;uW"
-msgstr ""
+msgstr "mikrowatt;mikrowatty;µW;uW"
 
 #: power.cpp:200
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 microwatts"
-msgstr ""
+msgstr "%1 mikrowatty"
 
 #: power.cpp:201
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 microwatt"
 msgid_plural "%1 microwatts"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 mikrowatt"
+msgstr[1] "%1 mikrowatty"
+msgstr[2] "%1 mikrowattů"
 
 #: power.cpp:206
 #, kde-format
@@ -11141,28 +11141,28 @@ msgstr "nW"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "nanowatts"
-msgstr ""
+msgstr "nanowatty"
 
 #: power.cpp:208
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "nanowatt;nanowatts;nW"
-msgstr ""
+msgstr "nanowatt;nanowatty;nW"
 
 #: power.cpp:210
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 nanowatts"
-msgstr ""
+msgstr "%1 nanowatty"
 
 #: power.cpp:211
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 nanowatt"
 msgid_plural "%1 nanowatts"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 nanowatt"
+msgstr[1] "%1 nanowatty"
+msgstr[2] "%1 nanowattů"
 
 #: power.cpp:216
 #, kde-format
@@ -11174,28 +11174,28 @@ msgstr "pW"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "picowatts"
-msgstr ""
+msgstr "pikowatty"
 
 #: power.cpp:218
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "picowatt;picowatts;pW"
-msgstr ""
+msgstr "pikowatt;pikowatty;pW"
 
 #: power.cpp:220
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 picowatts"
-msgstr ""
+msgstr "%1 pikowatty"
 
 #: power.cpp:221
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 picowatt"
 msgid_plural "%1 picowatts"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 pikowatt"
+msgstr[1] "%1 pikowatty"
+msgstr[2] "%1 pikowattů"
 
 #: power.cpp:226
 #, kde-format
@@ -11207,28 +11207,28 @@ msgstr "fW"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "femtowatts"
-msgstr ""
+msgstr "femtowatty"
 
 #: power.cpp:228
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "femtowatt;femtowatts;fW"
-msgstr ""
+msgstr "femtowatt;femtowatty;fW"
 
 #: power.cpp:230
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 femtowatts"
-msgstr ""
+msgstr "%1 femtowatty"
 
 #: power.cpp:231
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 femtowatt"
 msgid_plural "%1 femtowatts"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 femtowatt"
+msgstr[1] "%1 femtowatty"
+msgstr[2] "%1 femtowattů"
 
 #: power.cpp:236
 #, kde-format
@@ -11240,28 +11240,28 @@ msgstr "aW"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "attowatts"
-msgstr ""
+msgstr "attowatty"
 
 #: power.cpp:238
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "attowatt;attowatts;aW"
-msgstr ""
+msgstr "attowatt;attowatty;aW"
 
 #: power.cpp:240
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 attowatts"
-msgstr ""
+msgstr "%1 attowatty"
 
 #: power.cpp:241
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 attowatt"
 msgid_plural "%1 attowatts"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 attowatt"
+msgstr[1] "%1 attowatty"
+msgstr[2] "%1 attowattů"
 
 #: power.cpp:246
 #, kde-format
@@ -11273,28 +11273,28 @@ msgstr "zW"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "zeptowatts"
-msgstr ""
+msgstr "zeptowatty"
 
 #: power.cpp:248
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "zeptowatt;zeptowatts;zW"
-msgstr ""
+msgstr "zeptowatt;zeptowatty;zW"
 
 #: power.cpp:250
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 zeptowatts"
-msgstr ""
+msgstr "%1 zeptowatty"
 
 #: power.cpp:251
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 zeptowatt"
 msgid_plural "%1 zeptowatts"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 zeptowatt"
+msgstr[1] "%1 zeptowatty"
+msgstr[2] "%1 zeptowattů"
 
 #: power.cpp:256
 #, kde-format
@@ -11306,28 +11306,28 @@ msgstr "yW"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "yoctowatts"
-msgstr ""
+msgstr "yoktowatty"
 
 #: power.cpp:258
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "yoctowatt;yoctowatts;yW"
-msgstr ""
+msgstr "yoktowatt;yoktowatty;yW"
 
 #: power.cpp:260
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 yoctowatts"
-msgstr ""
+msgstr "%1 yoktowatty"
 
 #: power.cpp:261
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 yoctowatt"
 msgid_plural "%1 yoctowatts"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 yoktowatt"
+msgstr[1] "%1 yoktowatty"
+msgstr[2] "%1 yoktowatty"
 
 #: power.cpp:266
 #, kde-format
@@ -11339,28 +11339,28 @@ msgstr "hp"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "horsepowers"
-msgstr ""
+msgstr "koňské síly"
 
 #: power.cpp:268
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "horsepower;horsepowers;hp"
-msgstr ""
+msgstr "koňská síla;koňské síly;hp"
 
 #: power.cpp:270
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 horsepowers"
-msgstr ""
+msgstr "%1 koňské síly"
 
 #: power.cpp:271
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 horsepower"
 msgid_plural "%1 horsepowers"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 koňská síla"
+msgstr[1] "%1 koňské síly"
+msgstr[2] "%1 koňských sil"
 
 #: power.cpp:278
 #, kde-format
@@ -11378,7 +11378,7 @@ msgstr "decibel kilowatty"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "dBk;dBkW;dB(kW)"
-msgstr ""
+msgstr "dBk;dBkW;dB(kW)"
 
 #: power.cpp:282
 #, kde-format
@@ -11411,22 +11411,22 @@ msgstr "decibel watt"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "dBW;dB(W)"
-msgstr ""
+msgstr "dBW;dB(W)"
 
 #: power.cpp:292
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 decibel watts"
-msgstr ""
+msgstr "%1 decibel watty"
 
 #: power.cpp:293
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 decibel watt"
 msgid_plural "%1 decibel watts"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 decibel watt"
+msgstr[1] "%1 decibel watty"
+msgstr[2] "%1 decibel wattů"
 
 #: power.cpp:298
 #, kde-format
@@ -11438,46 +11438,46 @@ msgstr "dBm"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "decibel milliwatts"
-msgstr ""
+msgstr "decibel milliwatty"
 
 #: power.cpp:300
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "dBm;dBmW;dB(mW)"
-msgstr ""
+msgstr "dBm;dBmW;dB(mW)"
 
 #: power.cpp:302
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 decibel milliwatts"
-msgstr ""
+msgstr "%1 decibel milliwatty"
 
 #: power.cpp:303
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 decibel milliwatt"
 msgid_plural "%1 decibel milliwatts"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 decibel milliwatt"
+msgstr[1] "%1 decibel milliwatty"
+msgstr[2] "%1 decibel milliwattů"
 
 #: power.cpp:308
 #, kde-format
 msgctxt "power unit symbol"
 msgid "dBµW"
-msgstr ""
+msgstr "dBµW"
 
 #: power.cpp:309
 #, kde-format
 msgctxt "unit description in lists"
 msgid "decibel microwatts"
-msgstr ""
+msgstr "decibel mikrowatty"
 
 #: power.cpp:310
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "dBuW;dBµW;dB(uW);dB(µW)"
-msgstr ""
+msgstr "dBuW;dBµW;dB(uW);dB(µW)"
 
 #: power.cpp:312
 #, kde-format
@@ -11515,28 +11515,28 @@ msgstr "YPa"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "yottapascals"
-msgstr ""
+msgstr "yottapascaly"
 
 #: pressure.cpp:26
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "yottapascal;yottapascals;YPa"
-msgstr ""
+msgstr "yottapascal;yottapascaly;YPa"
 
 #: pressure.cpp:28
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 yottapascals"
-msgstr ""
+msgstr "%1 yottapascaly"
 
 #: pressure.cpp:29
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 yottapascal"
 msgid_plural "%1 yottapascals"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 yottapascal"
+msgstr[1] "%1 yottapascaly"
+msgstr[2] "%1 yottapascalů"
 
 #: pressure.cpp:34
 #, kde-format
@@ -11548,28 +11548,28 @@ msgstr "ZPa"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "zettapascals"
-msgstr ""
+msgstr "zettapascaly"
 
 #: pressure.cpp:36
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "zettapascal;zettapascals;ZPa"
-msgstr ""
+msgstr "zettapascal;zettapascaly;ZPa"
 
 #: pressure.cpp:38
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 zettapascals"
-msgstr ""
+msgstr "%1 zettapascaly"
 
 #: pressure.cpp:39
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 zettapascal"
 msgid_plural "%1 zettapascals"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 zettapascal"
+msgstr[1] "%1 zettapascaly"
+msgstr[2] "%1 zettapascalů"
 
 #: pressure.cpp:44
 #, kde-format
@@ -11581,28 +11581,28 @@ msgstr "EPa"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "exapascals"
-msgstr ""
+msgstr "exapascaly"
 
 #: pressure.cpp:46
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "exapascal;exapascals;EPa"
-msgstr ""
+msgstr "exapascal;exapascaly;EPa"
 
 #: pressure.cpp:48
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 exapascals"
-msgstr ""
+msgstr "%1 exapascaly"
 
 #: pressure.cpp:49
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 exapascal"
 msgid_plural "%1 exapascals"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 exapascal"
+msgstr[1] "%1 exapascaly"
+msgstr[2] "%1 exapascalů"
 
 #: pressure.cpp:54
 #, kde-format
@@ -11614,28 +11614,28 @@ msgstr "PPa"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "petapascals"
-msgstr ""
+msgstr "petapascaly"
 
 #: pressure.cpp:56
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "petapascal;petapascals;PPa"
-msgstr ""
+msgstr "petapascal;petapascaly;PPa"
 
 #: pressure.cpp:58
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 petapascals"
-msgstr ""
+msgstr "%1 petapascaly"
 
 #: pressure.cpp:59
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 petapascal"
 msgid_plural "%1 petapascals"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 petapascal"
+msgstr[1] "%1 petapascaly"
+msgstr[2] "%1 petapascalů"
 
 #: pressure.cpp:64
 #, kde-format
@@ -11647,28 +11647,28 @@ msgstr "TPa"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "terapascals"
-msgstr ""
+msgstr "terapascaly"
 
 #: pressure.cpp:66
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "terapascal;terapascals;TPa"
-msgstr ""
+msgstr "terapascal;terapascaly;TPa"
 
 #: pressure.cpp:68
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 terapascals"
-msgstr ""
+msgstr "%1 terapascaly"
 
 #: pressure.cpp:69
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 terapascal"
 msgid_plural "%1 terapascals"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 terapascal"
+msgstr[1] "%1 terapascaly"
+msgstr[2] "%1 terapascalů"
 
 #: pressure.cpp:74
 #, kde-format
@@ -11680,28 +11680,28 @@ msgstr "GPa"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "gigapascals"
-msgstr ""
+msgstr "gigapascaly"
 
 #: pressure.cpp:76
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "gigapascal;gigapascals;GPa"
-msgstr ""
+msgstr "gigapascal;gigapascaly;GPa"
 
 #: pressure.cpp:78
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 gigapascals"
-msgstr ""
+msgstr "%1 gigapascaly"
 
 #: pressure.cpp:79
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 gigapascal"
 msgid_plural "%1 gigapascals"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 gigapascal"
+msgstr[1] "%1 gigapascaly"
+msgstr[2] "%1 gigapascalů"
 
 #: pressure.cpp:84
 #, kde-format
@@ -11713,28 +11713,28 @@ msgstr "MPa"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "megapascals"
-msgstr ""
+msgstr "megapascaly"
 
 #: pressure.cpp:86
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "megapascal;megapascals;MPa"
-msgstr ""
+msgstr "megapascal;megapascaly;MPa"
 
 #: pressure.cpp:88
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 megapascals"
-msgstr ""
+msgstr "%1 megapascaly"
 
 #: pressure.cpp:89
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 megapascal"
 msgid_plural "%1 megapascals"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 megapascal"
+msgstr[1] "%1 megapascaly"
+msgstr[2] "%1 megapascalů"
 
 #: pressure.cpp:94
 #, kde-format
@@ -11746,28 +11746,28 @@ msgstr "kPa"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "kilopascals"
-msgstr ""
+msgstr "kilopascaly"
 
 #: pressure.cpp:96
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "kilopascal;kilopascals;kPa"
-msgstr ""
+msgstr "kilopascal;kilopascaly;kPa"
 
 #: pressure.cpp:98
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 kilopascals"
-msgstr ""
+msgstr "%1 kilopascaly"
 
 #: pressure.cpp:99
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 kilopascal"
 msgid_plural "%1 kilopascals"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 kilopascal"
+msgstr[1] "%1 kilopascaly"
+msgstr[2] "%1 kilopascalů"
 
 #: pressure.cpp:104
 #, kde-format
@@ -11779,28 +11779,28 @@ msgstr "hPa"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "hectopascals"
-msgstr ""
+msgstr "hektopascaly"
 
 #: pressure.cpp:106
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "hectopascal;hectopascals;hPa"
-msgstr ""
+msgstr "hektopascal;hektopascaly;hPa"
 
 #: pressure.cpp:108
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 hectopascals"
-msgstr ""
+msgstr "%1 hektopascaly"
 
 #: pressure.cpp:109
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 hectopascal"
 msgid_plural "%1 hectopascals"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 hektopascal"
+msgstr[1] "%1 hektopascaly"
+msgstr[2] "%1 hektopascalů"
 
 #: pressure.cpp:114
 #, kde-format
@@ -11812,28 +11812,28 @@ msgstr "daPa"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "decapascals"
-msgstr ""
+msgstr "dekapascaly"
 
 #: pressure.cpp:116
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "decapascal;decapascals;daPa"
-msgstr ""
+msgstr "dekapascal;dekapascaly;daPa"
 
 #: pressure.cpp:118
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 decapascals"
-msgstr ""
+msgstr "%1 dekapascaly"
 
 #: pressure.cpp:119
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 decapascal"
 msgid_plural "%1 decapascals"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 dekapascal"
+msgstr[1] "%1 dekapascaly"
+msgstr[2] "%1 dekapascalů"
 
 #: pressure.cpp:124
 #, kde-format
@@ -11845,28 +11845,28 @@ msgstr "Pa"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "pascals"
-msgstr "paskaly"
+msgstr "pascaly"
 
 #: pressure.cpp:126
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "pascal;pascals;Pa"
-msgstr ""
+msgstr "pascal;pascaly;Pa"
 
 #: pressure.cpp:128
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 pascals"
-msgstr "%1 paskaly"
+msgstr "%1 pascaly"
 
 #: pressure.cpp:129
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 pascal"
 msgid_plural "%1 pascals"
-msgstr[0] "%1 paskal"
-msgstr[1] "%1 paskaly"
-msgstr[2] "%1 paskalů"
+msgstr[0] "%1 pascal"
+msgstr[1] "%1 pascaly"
+msgstr[2] "%1 pascalů"
 
 #: pressure.cpp:134
 #, kde-format
@@ -11878,28 +11878,28 @@ msgstr "dPa"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "decipascals"
-msgstr ""
+msgstr "decipascaly"
 
 #: pressure.cpp:136
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "decipascal;decipascals;dPa"
-msgstr ""
+msgstr "decipascal;decipascaly;dPa"
 
 #: pressure.cpp:138
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 decipascals"
-msgstr ""
+msgstr "%1 decipascaly"
 
 #: pressure.cpp:139
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 decipascal"
 msgid_plural "%1 decipascals"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 decipascal"
+msgstr[1] "%1 decipascaly"
+msgstr[2] "%1 decipascalů"
 
 #: pressure.cpp:144
 #, kde-format
@@ -11911,28 +11911,28 @@ msgstr "cPa"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "centipascals"
-msgstr ""
+msgstr "centipascaly"
 
 #: pressure.cpp:146
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "centipascal;centipascals;cPa"
-msgstr ""
+msgstr "centipascal;centipascaly;cPa"
 
 #: pressure.cpp:148
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 centipascals"
-msgstr ""
+msgstr "%1 centipascaly"
 
 #: pressure.cpp:149
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 centipascal"
 msgid_plural "%1 centipascals"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 centipascal"
+msgstr[1] "%1 centipascaly"
+msgstr[2] "%1 centipascalů"
 
 #: pressure.cpp:154
 #, kde-format
@@ -11944,28 +11944,28 @@ msgstr "mPa"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "millipascals"
-msgstr ""
+msgstr "millipascaly"
 
 #: pressure.cpp:156
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "millipascal;millipascals;mPa"
-msgstr ""
+msgstr "millipascal;millipascaly;mPa"
 
 #: pressure.cpp:158
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 millipascals"
-msgstr ""
+msgstr "%1 millipascaly"
 
 #: pressure.cpp:159
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 millipascal"
 msgid_plural "%1 millipascals"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 millipascal"
+msgstr[1] "%1 millipascaly"
+msgstr[2] "%1 millipascalů"
 
 #: pressure.cpp:164
 #, kde-format
@@ -11977,28 +11977,28 @@ msgstr "µPa"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "micropascals"
-msgstr ""
+msgstr "mikropascaly"
 
 #: pressure.cpp:166
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "micropascal;micropascals;µPa;uPa"
-msgstr ""
+msgstr "mikropascal;mikropascaly;µPa;uPa"
 
 #: pressure.cpp:168
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 micropascals"
-msgstr ""
+msgstr "%1 mikropascaly"
 
 #: pressure.cpp:169
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 micropascal"
 msgid_plural "%1 micropascals"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 mikropascal"
+msgstr[1] "%1 mikropascaly"
+msgstr[2] "%1 mikropascaly"
 
 #: pressure.cpp:174
 #, kde-format
@@ -12010,28 +12010,28 @@ msgstr "nPa"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "nanopascals"
-msgstr ""
+msgstr "nanopascaly"
 
 #: pressure.cpp:176
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "nanopascal;nanopascals;nPa"
-msgstr ""
+msgstr "nanopascal;nanopascaly;nPa"
 
 #: pressure.cpp:178
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 nanopascals"
-msgstr ""
+msgstr "%1 nanopascaly"
 
 #: pressure.cpp:179
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 nanopascal"
 msgid_plural "%1 nanopascals"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 nanopascal"
+msgstr[1] "%1 nanopascaly"
+msgstr[2] "%1 nanopascalů"
 
 #: pressure.cpp:184
 #, kde-format
@@ -12043,28 +12043,28 @@ msgstr "pPa"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "picopascals"
-msgstr ""
+msgstr "pikopascaly"
 
 #: pressure.cpp:186
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "picopascal;picopascals;pPa"
-msgstr ""
+msgstr "pikopascal;pikopascaly;pPa"
 
 #: pressure.cpp:188
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 picopascals"
-msgstr ""
+msgstr "%1 pikopascaly"
 
 #: pressure.cpp:189
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 picopascal"
 msgid_plural "%1 picopascals"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 pikopascal"
+msgstr[1] "%1 pikopascaly"
+msgstr[2] "%1 pikopascaly"
 
 #: pressure.cpp:194
 #, kde-format
@@ -12076,28 +12076,28 @@ msgstr "fPa"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "femtopascals"
-msgstr ""
+msgstr "femtopascaly"
 
 #: pressure.cpp:196
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "femtopascal;femtopascals;fPa"
-msgstr ""
+msgstr "femtopascal;femtopascaly;fPa"
 
 #: pressure.cpp:198
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 femtopascals"
-msgstr ""
+msgstr "%1 femtopascaly"
 
 #: pressure.cpp:199
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 femtopascal"
 msgid_plural "%1 femtopascals"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 femtopascal"
+msgstr[1] "%1 femtopascaly"
+msgstr[2] "%1 femtopascalů"
 
 #: pressure.cpp:204
 #, kde-format
@@ -12109,28 +12109,28 @@ msgstr "aPa"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "attopascals"
-msgstr ""
+msgstr "attopascaly"
 
 #: pressure.cpp:206
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "attopascal;attopascals;aPa"
-msgstr ""
+msgstr "attopascal;attopascaly;aPa"
 
 #: pressure.cpp:208
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 attopascals"
-msgstr ""
+msgstr "%1 attopascaly"
 
 #: pressure.cpp:209
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 attopascal"
 msgid_plural "%1 attopascals"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 attopascal"
+msgstr[1] "%1 attopascaly"
+msgstr[2] "%1 attopascalů"
 
 #: pressure.cpp:214
 #, kde-format
@@ -12142,28 +12142,28 @@ msgstr "zPa"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "zeptopascals"
-msgstr ""
+msgstr "zeptopascaly"
 
 #: pressure.cpp:216
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "zeptopascal;zeptopascals;zPa"
-msgstr ""
+msgstr "zeptopascal;zeptopascaly;zPa"
 
 #: pressure.cpp:218
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 zeptopascals"
-msgstr ""
+msgstr "%1 zeptopascaly"
 
 #: pressure.cpp:219
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 zeptopascal"
 msgid_plural "%1 zeptopascals"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 zeptopascal"
+msgstr[1] "%1 zeptopascaly"
+msgstr[2] "%1 zeptopascalů"
 
 #: pressure.cpp:224
 #, kde-format
@@ -12175,28 +12175,28 @@ msgstr "yPa"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "yoctopascals"
-msgstr ""
+msgstr "yoktopascaly"
 
 #: pressure.cpp:226
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "yoctopascal;yoctopascals;yPa"
-msgstr ""
+msgstr "yoktopascal;yoktopascaly;yPa"
 
 #: pressure.cpp:228
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 yoctopascals"
-msgstr ""
+msgstr "%1 yoktopascaly"
 
 #: pressure.cpp:229
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 yoctopascal"
 msgid_plural "%1 yoctopascals"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 yoktopascal"
+msgstr[1] "%1 yoktopascaly"
+msgstr[2] "%1 yoktopascalů"
 
 #: pressure.cpp:234
 #, kde-format
@@ -12214,7 +12214,7 @@ msgstr "bary"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "bar;bars;bar"
-msgstr ""
+msgstr "bar;bary"
 
 #: pressure.cpp:238
 #, kde-format
@@ -12247,7 +12247,7 @@ msgstr "millibary"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "millibar;millibars;mbar;mb"
-msgstr ""
+msgstr "millibar;millibary;mbar;mb"
 
 #: pressure.cpp:248
 #, kde-format
@@ -12280,7 +12280,7 @@ msgstr "decibary"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "decibar;decibars;dbar"
-msgstr ""
+msgstr "decibar;decibary;dbar"
 
 #: pressure.cpp:258
 #, kde-format
@@ -12340,28 +12340,28 @@ msgstr "at"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "technical atmospheres"
-msgstr ""
+msgstr "technické atmosféry"
 
 #: pressure.cpp:276
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "technical atmosphere;technical atmospheres;at"
-msgstr ""
+msgstr "technická atmosféra;technické atmosféry;at"
 
 #: pressure.cpp:278
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 technical atmospheres"
-msgstr ""
+msgstr "%1 technické atmosféry"
 
 #: pressure.cpp:279
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 technical atmosphere"
 msgid_plural "%1 technical atmospheres"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 technická atmosféra"
+msgstr[1] "%1 technické atmosféry"
+msgstr[2] "%1 technických atmosfér"
 
 #: pressure.cpp:284
 #, kde-format
@@ -12379,7 +12379,7 @@ msgstr "atmosféry"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "atmosphere;atmospheres;atm"
-msgstr ""
+msgstr "atmosféra;atmosféry;atm"
 
 #: pressure.cpp:288
 #, kde-format
@@ -12406,28 +12406,28 @@ msgstr "psi"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "pound-force per square inch"
-msgstr ""
+msgstr "libra síly na čtvereční palec"
 
 #: pressure.cpp:296
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "pound-force per square inch;pound-force per square inches;psi"
-msgstr ""
+msgstr "libra síly na čtvereční palec;libry síly na čtvereční palec;psi"
 
 #: pressure.cpp:298
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 pound-force per square inches"
-msgstr ""
+msgstr "%1 libry síly na čtvereční palec"
 
 #: pressure.cpp:299
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 pound-force per square inch"
 msgid_plural "%1 pound-force per square inch"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 libra síly na čtvereční palec"
+msgstr[1] "%1 libry síly na čtvereční palec"
+msgstr[2] "%1 liber síly na čtvereční palec"
 
 #: pressure.cpp:305
 #, kde-format
@@ -12445,7 +12445,7 @@ msgstr "palce rtuti"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "inch of mercury;inches of mercury;inHg;in\""
-msgstr ""
+msgstr "palec rtuti;palce rtuti;inHg;in\""
 
 #: pressure.cpp:309
 #, kde-format
@@ -12478,7 +12478,7 @@ msgstr "milimetry rtuti"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "millimeter of mercury;millimeters of mercury;mmHg"
-msgstr ""
+msgstr "milimetr rtuti;milimetry rtuti;mmHg"
 
 #: pressure.cpp:320
 #, kde-format
@@ -12522,7 +12522,7 @@ msgstr "kelviny"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "kelvin;kelvins;K"
-msgstr ""
+msgstr "kelvin;kelviny;K"
 
 #: temperature.cpp:190
 #, kde-format
@@ -12561,16 +12561,16 @@ msgstr "Celsius;°C;C"
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 degrees Celsius"
-msgstr ""
+msgstr "%1 stupně Celsia"
 
 #: temperature.cpp:201
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 degree Celsius"
 msgid_plural "%1 degrees Celsius"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 stupeň Celsia"
+msgstr[1] "%1 stupně Celsia"
+msgstr[2] "%1 stupňů Celsia"
 
 #: temperature.cpp:206
 #, kde-format
@@ -12594,16 +12594,16 @@ msgstr "Fahrenheit;°F;F"
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 degrees Fahrenheit"
-msgstr ""
+msgstr "%1 stupně Fahrenheita"
 
 #: temperature.cpp:211
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 degree Fahrenheit"
 msgid_plural "%1 degrees Fahrenheit"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 stupeň Fahrenheita"
+msgstr[1] "%1 stupně Fahrenheita"
+msgstr[2] "%1 stupňů Fahrenheita"
 
 #: temperature.cpp:216
 #, kde-format
@@ -12660,16 +12660,16 @@ msgstr "Delisle;°De;De"
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 degrees Delisle"
-msgstr ""
+msgstr "%1 stupně Delisle"
 
 #: temperature.cpp:231
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 degree Delisle"
 msgid_plural "%1 degrees Delisle"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 stupeň Delisle"
+msgstr[1] "%1 stupně Delisle"
+msgstr[2] "%1 stupňů Delisle"
 
 #: temperature.cpp:236
 #, kde-format
@@ -12693,16 +12693,16 @@ msgstr "Newton;°N;N"
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 degrees Newton"
-msgstr ""
+msgstr "%1 stupně Newtona"
 
 #: temperature.cpp:241
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 degree Newton"
 msgid_plural "%1 degrees Newton"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 stupeň Newtona"
+msgstr[1] "%1 stupně Newtona"
+msgstr[2] "%1 stupňů Newtona"
 
 #: temperature.cpp:246
 #, kde-format
@@ -12720,22 +12720,22 @@ msgstr "Réaumur"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "Réaumur;°Ré;Ré;Reaumur;°Re;Re"
-msgstr ""
+msgstr "Réaumur;°Ré;Ré;Reaumur;°Re;Re"
 
 #: temperature.cpp:250
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 degrees Réaumur"
-msgstr ""
+msgstr "%1 stupně Réaumura"
 
 #: temperature.cpp:251
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 degree Réaumur"
 msgid_plural "%1 degrees Réaumur"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 stupeň Réaumura"
+msgstr[1] "%1 stupně Réaumura"
+msgstr[2] "%1 stupňů Réaumura"
 
 #: temperature.cpp:256
 #, kde-format
@@ -12753,22 +12753,22 @@ msgstr "Rømer"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "Rømer;°Rø;Rø;Romer;°Ro;Ro"
-msgstr ""
+msgstr "Rømer;°Rø;Rø;Romer;°Ro;Ro"
 
 #: temperature.cpp:260
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 degrees Rømer"
-msgstr ""
+msgstr "%1 stupně Rømera"
 
 #: temperature.cpp:261
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 degree Rømer"
 msgid_plural "%1 degrees Rømer"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 stupeň Rømera"
+msgstr[1] "%1 stupně Rømera"
+msgstr[2] "%1 stupňů Rømera"
 
 #: thermal_conductivity.cpp:17
 #, kde-format
@@ -12791,28 +12791,28 @@ msgstr "W/m·K"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "watt per meter kelvin"
-msgstr ""
+msgstr "watt na metr a kelvin"
 
 #: thermal_conductivity.cpp:26
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "watt per meter kelvin;watt per meter-kelvin;W/mK;W/m.K"
-msgstr ""
+msgstr "watt na metr a kelvin;watty na metr a kelvin;W/mK;W/m.K"
 
 #: thermal_conductivity.cpp:28
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 watts per meter kelvin"
-msgstr ""
+msgstr "%1 watty na metr a kelvin"
 
 #: thermal_conductivity.cpp:29
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 watt per meter kelvin"
 msgid_plural "%1 watts per meter kelvin"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 watt na metr a kelvin"
+msgstr[1] "%1 watty na metr a kelvin"
+msgstr[2] "%1 wattů na metr a kelvin"
 
 #: thermal_conductivity.cpp:34
 #, kde-format
@@ -12824,7 +12824,7 @@ msgstr "Btu/ft·hr·°F"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "btu per foot hour degree Fahrenheit"
-msgstr ""
+msgstr "btu na stopu za hodinu na stupeň Fahrenheita"
 
 #: thermal_conductivity.cpp:37
 #, kde-format
@@ -12832,22 +12832,22 @@ msgctxt "unit synonyms for matching user input"
 msgid ""
 "btu per foot hour degree Fahrenheit;btu per foot hour Fahrenheit;btu per "
 "foot-hour-Fahrenheit;Btu/ft-hr-F"
-msgstr ""
+msgstr "btu na stopu za hodinu na stupeň Fahrenheita;Btu/ft-hr-F"
 
 #: thermal_conductivity.cpp:39
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 btu per foot hour degree Fahrenheit"
-msgstr ""
+msgstr "%1 btu na stopu za hodinu na stupeň Fahrenheita"
 
 #: thermal_conductivity.cpp:40
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 btu per foot hour degree Fahrenheit"
 msgid_plural "%1 btu per foot hour degree Fahrenheit"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 btu na stopu za hodinu na stupeň Fahrenheita"
+msgstr[1] "%1 btu na stopu za hodinu na stupeň Fahrenheita"
+msgstr[2] "%1 btu na stopu za hodinu na stupeň Fahrenheita"
 
 #: thermal_conductivity.cpp:45
 #, kde-format
@@ -12859,7 +12859,7 @@ msgstr "Btu/ft²·hr·°F/in"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "btu per square foot hour degree Fahrenheit per inch"
-msgstr ""
+msgstr "btu na čtvereční stopu za hodinu na stupeň Fahrenheita na palec"
 
 #: thermal_conductivity.cpp:48
 #, kde-format
@@ -12869,26 +12869,28 @@ msgid ""
 "hour Fahrenheit per inch;btu per sq foot-hour-Fahrenheit per inch;Btu/ft^2-"
 "hr-F/in"
 msgstr ""
+"btu na čtvereční stopu za hodinu na stupeň Fahrenheita na palec;Btu/ft^2-hr-"
+"F/in"
 
 #: thermal_conductivity.cpp:51
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 btu per square foot hour degree Fahrenheit per inch"
-msgstr ""
+msgstr "%1 btu na čtvereční stopu za hodinu na stupeň Fahrenheita na palec"
 
 #: thermal_conductivity.cpp:53
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 btu per square foot hour degree Fahrenheit per inch"
 msgid_plural "%1 btu per square foot hour degree Fahrenheit per inch"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 btu na čtvereční stopu za hodinu na stupeň Fahrenheita na palec"
+msgstr[1] "%1 btu na čtvereční stopu za hodinu na stupeň Fahrenheita na palec"
+msgstr[2] "%1 btu na čtvereční stopu za hodinu na stupeň Fahrenheita na palec"
 
 #: thermal_flux.cpp:18
 #, kde-format
 msgid "Thermal Flux Density"
-msgstr ""
+msgstr "Hustota tepelného toku"
 
 #: thermal_flux.cpp:20
 #, kde-format
@@ -12906,30 +12908,28 @@ msgstr "W/m²"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "watt per square meter"
-msgstr ""
+msgstr "watt na metr čtvereční"
 
 #: thermal_flux.cpp:27
-#, fuzzy, kde-format
-#| msgctxt "unit synonyms for matching user input"
-#| msgid "square meter;square meters;sq m;m²;m/-2;m^2;m2"
+#, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "watt per square meter;W/m²;W/m2;W/m^2"
-msgstr "čtvereční metr;čtvereční metry;m²;m/-2;m^2;m2"
+msgstr "watt na metr čtvereční;W/m²;W/m2;W/m^2"
 
 #: thermal_flux.cpp:29
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 watts per square meter"
-msgstr ""
+msgstr "%1 watty na metr čtvereční"
 
 #: thermal_flux.cpp:30
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 watt per square meter"
 msgid_plural "%1 watts per square meter"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 watt na metr čtvereční"
+msgstr[1] "%1 watty na metr čtvereční"
+msgstr[2] "%1 watty na metr čtvereční"
 
 #: thermal_flux.cpp:35
 #, kde-format
@@ -12941,7 +12941,7 @@ msgstr "Btu/hr/ft²"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "btu per hour per square foot"
-msgstr ""
+msgstr "btu za hodinu na čtvereční stopu"
 
 #: thermal_flux.cpp:37
 #, kde-format
@@ -12950,21 +12950,23 @@ msgid ""
 "btu per hour per square foot;Btu/hr/ft²;Btu/hr/ft2;Btu/hr/ft^2;Btu/ft²/hr;"
 "Btu/ft^2/hr;Btu/ft2/hr"
 msgstr ""
+"btu za hodinu na čtvereční stopu;Btu/hr/ft²;Btu/hr/ft2;Btu/hr/ft^2;Btu/ft²/"
+"hr;Btu/ft^2/hr;Btu/ft2/hr"
 
 #: thermal_flux.cpp:39
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 btu per hour per square foot"
-msgstr ""
+msgstr "%1 btu za hodinu na čtvereční stopu"
 
 #: thermal_flux.cpp:40
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 btu per hour per square foot"
 msgid_plural "%1 btu per hour per square foot"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 btu za hodinu na čtvereční stopu"
+msgstr[1] "%1 btu za hodinu na čtvereční stopu"
+msgstr[2] "%1 btu za hodinu na čtvereční stopu"
 
 #: thermal_generation.cpp:17
 #, kde-format
@@ -12987,28 +12989,28 @@ msgstr "W/m³"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "watt per cubic meter"
-msgstr ""
+msgstr "watt na metr krychlový"
 
 #: thermal_generation.cpp:26
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "watt per cubic meter;W/m³;W/m3;W/m^3"
-msgstr ""
+msgstr "watt na metr krychlový;W/m³;W/m3;W/m^3"
 
 #: thermal_generation.cpp:28
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 watts per cubic meter"
-msgstr ""
+msgstr "%1 watty na metr krychlový"
 
 #: thermal_generation.cpp:29
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 watt per cubic meter"
 msgid_plural "%1 watts per cubic meter"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 watt na metr krychlový"
+msgstr[1] "%1 watty na metr krychlový"
+msgstr[2] "%1 wattů na metr krychlový"
 
 #: thermal_generation.cpp:34
 #, kde-format
@@ -13020,7 +13022,7 @@ msgstr "Btu/hr/ft³"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "btu per hour per cubic foot"
-msgstr ""
+msgstr "btu za hodinu na kubickou stopu"
 
 #: thermal_generation.cpp:36
 #, kde-format
@@ -13029,21 +13031,23 @@ msgid ""
 "btu per hour per cubic foot;Btu/hr/ft³;Btu/hr/ft3;Btu/hr/ft^3;Btu/ft³/hr;Btu/"
 "ft^3/hr;Btu/ft3/hr"
 msgstr ""
+"btu za hodinu na kubickou stopu;Btu/hr/ft³;Btu/hr/ft3;Btu/hr/ft^3;Btu/ft³/hr;"
+"Btu/ft^3/hr;Btu/ft3/hr"
 
 #: thermal_generation.cpp:38
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 btu per hour per cubic foot"
-msgstr ""
+msgstr "%1 btu za hodinu na kubickou stopu"
 
 #: thermal_generation.cpp:39
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 btu per hour per cubic foot"
 msgid_plural "%1 btu per hour per cubic foot"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 btu za hodinu na kubickou stopu"
+msgstr[1] "%1 btu za hodinu na kubickou stopu"
+msgstr[2] "%1 btu za hodinu na kubickou stopu"
 
 #: timeunit.cpp:17
 #, kde-format
@@ -13066,28 +13070,28 @@ msgstr "Ys"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "yottaseconds"
-msgstr ""
+msgstr "yottasekundy"
 
 #: timeunit.cpp:26
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "yottasecond;yottaseconds;Ys"
-msgstr ""
+msgstr "yottasekunda;yottasekundy;Ys"
 
 #: timeunit.cpp:28
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 yottaseconds"
-msgstr ""
+msgstr "%1 yottasekundy"
 
 #: timeunit.cpp:29
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 yottasecond"
 msgid_plural "%1 yottaseconds"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 yottasekunda"
+msgstr[1] "%1 yottasekundy"
+msgstr[2] "%1 yottasekund"
 
 #: timeunit.cpp:34
 #, kde-format
@@ -13099,28 +13103,28 @@ msgstr "Zs"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "zettaseconds"
-msgstr ""
+msgstr "zettasekundy"
 
 #: timeunit.cpp:36
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "zettasecond;zettaseconds;Zs"
-msgstr ""
+msgstr "zettasekunda;zettasekundy;Zs"
 
 #: timeunit.cpp:38
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 zettaseconds"
-msgstr ""
+msgstr "%1 zettasekundy"
 
 #: timeunit.cpp:39
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 zettasecond"
 msgid_plural "%1 zettaseconds"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 zettasekunda"
+msgstr[1] "%1 zettasekundy"
+msgstr[2] "%1 zettasekund"
 
 #: timeunit.cpp:44
 #, kde-format
@@ -13132,28 +13136,28 @@ msgstr "Es"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "exaseconds"
-msgstr ""
+msgstr "exasekundy"
 
 #: timeunit.cpp:46
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "exasecond;exaseconds;Es"
-msgstr ""
+msgstr "exasekunda;exasekundy;Es"
 
 #: timeunit.cpp:48
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 exaseconds"
-msgstr ""
+msgstr "%1 exasekundy"
 
 #: timeunit.cpp:49
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 exasecond"
 msgid_plural "%1 exaseconds"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 exasekunda"
+msgstr[1] "%1 exasekundy"
+msgstr[2] "%1 exasekund"
 
 #: timeunit.cpp:54
 #, kde-format
@@ -13165,28 +13169,28 @@ msgstr "Ps"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "petaseconds"
-msgstr ""
+msgstr "petasekundy"
 
 #: timeunit.cpp:56
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "petasecond;petaseconds;Ps"
-msgstr ""
+msgstr "petasekunda;petasekundy;Ps"
 
 #: timeunit.cpp:58
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 petaseconds"
-msgstr ""
+msgstr "%1 petasekundy"
 
 #: timeunit.cpp:59
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 petasecond"
 msgid_plural "%1 petaseconds"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 petasekunda"
+msgstr[1] "%1 petasekundy"
+msgstr[2] "%1 petasekund"
 
 #: timeunit.cpp:64
 #, kde-format
@@ -13198,28 +13202,28 @@ msgstr "Ts"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "teraseconds"
-msgstr ""
+msgstr "terasekundy"
 
 #: timeunit.cpp:66
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "terasecond;teraseconds;Ts"
-msgstr ""
+msgstr "terasekunda;terasekundy;Ts"
 
 #: timeunit.cpp:68
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 teraseconds"
-msgstr ""
+msgstr "%1 terasekundy"
 
 #: timeunit.cpp:69
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 terasecond"
 msgid_plural "%1 teraseconds"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 terasekunda"
+msgstr[1] "%1 terasekundy"
+msgstr[2] "%1 terasekund"
 
 #: timeunit.cpp:74
 #, kde-format
@@ -13231,28 +13235,28 @@ msgstr "Gs"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "gigaseconds"
-msgstr ""
+msgstr "gigasekundy"
 
 #: timeunit.cpp:76
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "gigasecond;gigaseconds;Gs"
-msgstr ""
+msgstr "gigasekunda;gigasekundy;Gs"
 
 #: timeunit.cpp:78
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 gigaseconds"
-msgstr ""
+msgstr "%1 gigasekundy"
 
 #: timeunit.cpp:79
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 gigasecond"
 msgid_plural "%1 gigaseconds"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 gigasekunda"
+msgstr[1] "%1 gigasekundy"
+msgstr[2] "%1 gigasekund"
 
 #: timeunit.cpp:84
 #, kde-format
@@ -13264,28 +13268,28 @@ msgstr "Ms"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "megaseconds"
-msgstr ""
+msgstr "megasekundy"
 
 #: timeunit.cpp:86
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "megasecond;megaseconds;Ms"
-msgstr ""
+msgstr "megasekunda;megasekundy;Ms"
 
 #: timeunit.cpp:88
 #, kde-format
 msgctxt "amount in units (real)"
 msgid "%1 megaseconds"
-msgstr ""
+msgstr "%1 megasekundy"
 
 #: timeunit.cpp:89
 #, kde-format
 msgctxt "amount in units (integer)"
 msgid "%1 megasecond"
 msgid_plural "%1 megaseconds"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 megasekunda"
+msgstr[1] "%1 megasekundy"
+msgstr[2] "%1 megasekund"
 
 #: timeunit.cpp:94
 #, kde-format
@@ -13303,7 +13307,7 @@ msgstr "kilosekundy"
 #, kde-format
 msgctxt "unit synonyms for matching user input"
 msgid "kilosecond;kiloseconds;ks"
-msgstr ""
+msgstr "kilosekunda;kilosekundy;ks"
 
 #: timeunit.cpp:98
 #, kde-format
@@ -13330,7 +13334,7 @@ msgstr "hs"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "hectoseconds"
-msgstr ""
+msgstr "hektosekundy"
 
 #: timeunit.cpp:106
 #, kde-format
