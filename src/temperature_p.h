@@ -8,10 +8,10 @@
 #ifndef TEMPERATURE_P_H
 #define TEMPERATURE_P_H
 
-#include "unitcategory_p.h"
-
 namespace KUnitConversion
 {
+class UnitCategory;
+
 namespace Temperature
 {
     UnitCategory makeCategory();

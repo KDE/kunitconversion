@@ -30,12 +30,10 @@
 #include "thermal_flux_p.h"
 #include "thermal_generation_p.h"
 #include "timeunit_p.h"
-#include "unit.h"
 #include "velocity_p.h"
 #include "voltage_p.h"
 #include "volume_p.h"
 
-#include <KLocalizedString>
 
 namespace KUnitConversion
 {

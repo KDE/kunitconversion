@@ -16,8 +16,6 @@
 
 namespace KUnitConversion
 {
-class Value;
-class UnitCategory;
 class ConverterPrivate;
 
 /*!

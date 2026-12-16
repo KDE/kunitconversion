@@ -8,10 +8,10 @@
 #ifndef LENGTH_P_H
 #define LENGTH_P_H
 
-#include "unitcategory_p.h"
-
 namespace KUnitConversion
 {
+class UnitCategory;
+
 namespace Length
 {
     UnitCategory makeCategory();

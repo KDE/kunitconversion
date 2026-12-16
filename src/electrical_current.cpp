@@ -8,6 +8,7 @@
 
 #include "electrical_current_p.h"
 #include "unit_p.h"
+#include "unitcategory_p.h"
 
 #include <KLocalizedString>
 

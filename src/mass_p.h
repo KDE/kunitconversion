@@ -9,10 +9,10 @@
 #ifndef MASS_P_H
 #define MASS_P_H
 
-#include "unitcategory_p.h"
-
 namespace KUnitConversion
 {
+class UnitCategory;
+
 namespace Mass
 {
     UnitCategory makeCategory();

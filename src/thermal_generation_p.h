@@ -8,10 +8,10 @@
 #ifndef THERMALGENERATION_P_H
 #define THERMALGENERATION_P_H
 
-#include "unitcategory_p.h"
-
 namespace KUnitConversion
 {
+class UnitCategory;
+
 namespace ThermalGeneration
 {
     UnitCategory makeCategory();

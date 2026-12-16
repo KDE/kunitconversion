@@ -8,10 +8,10 @@
 #ifndef PRESSURE_P_H
 #define PRESSURE_P_H
 
-#include "unitcategory_p.h"
-
 namespace KUnitConversion
 {
+class UnitCategory;
+
 namespace Pressure
 {
     UnitCategory makeCategory();

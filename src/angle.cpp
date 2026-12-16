@@ -7,10 +7,11 @@
 
 #include "angle_p.h"
 #include "unit_p.h"
+#include "unitcategory_p.h"
 
 #include <KLocalizedString>
 
-#include <math.h>
+#include <numbers>
 
 namespace KUnitConversion
 {

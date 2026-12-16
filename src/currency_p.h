@@ -8,11 +8,14 @@
 #ifndef CURRENCY_P_H
 #define CURRENCY_P_H
 
-#include "unitcategory_p.h"
+#include "kunitconversion/kunitconversion_export.h"
+
 #include <QDateTime>
 
 namespace KUnitConversion
 {
+class UnitCategory;
+
 namespace Currency
 {
     UnitCategory makeCategory();

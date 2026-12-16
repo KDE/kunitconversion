@@ -8,10 +8,10 @@
 #ifndef FORCE_P_H
 #define FORCE_P_H
 
-#include "unitcategory_p.h"
-
 namespace KUnitConversion
 {
+class UnitCategory;
+
 namespace Force
 {
     UnitCategory makeCategory();

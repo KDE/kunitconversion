@@ -6,6 +6,7 @@
  */
 
 #include "unit_p.h"
+#include "unitcategory_p.h"
 #include "volume_p.h"
 
 #include <KLocalizedString>

@@ -7,6 +7,7 @@
 
 #include "temperature_p.h"
 #include "unit_p.h"
+#include "unitcategory_p.h"
 
 #include <KLocalizedString>
 

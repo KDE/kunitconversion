@@ -8,10 +8,10 @@
 #ifndef VELOCITY_P_H
 #define VELOCITY_P_H
 
-#include "unitcategory_p.h"
-
 namespace KUnitConversion
 {
+class UnitCategory;
+
 namespace Velocity
 {
     UnitCategory makeCategory();

@@ -9,10 +9,10 @@
 #ifndef THERMALFLUX_P_H
 #define THERMALFLUX_P_H
 
-#include "unitcategory_p.h"
-
 namespace KUnitConversion
 {
+class UnitCategory;
+
 namespace ThermalFlux
 {
     UnitCategory makeCategory();

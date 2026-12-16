@@ -8,10 +8,10 @@
 #ifndef FUELEFFICIENCY_P_H
 #define FUELEFFICIENCY_P_H
 
-#include "unitcategory_p.h"
-
 namespace KUnitConversion
 {
+class UnitCategory;
+
 namespace FuelEfficiency
 {
     UnitCategory makeCategory();

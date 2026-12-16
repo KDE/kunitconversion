@@ -7,8 +7,8 @@
  */
 
 #include "weight_per_area_p.h"
-#include "unit.h"
 #include "unit_p.h"
+#include "unitcategory_p.h"
 
 #include <KLocalizedString>
 

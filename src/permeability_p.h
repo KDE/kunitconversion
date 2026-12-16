@@ -7,10 +7,10 @@
 #ifndef PERMEABILITY_P_H
 #define PERMEABILITY_P_H
 
-#include "unitcategory_p.h"
-
 namespace KUnitConversion
 {
+class UnitCategory;
+
 namespace Permeability
 {
     UnitCategory makeCategory();

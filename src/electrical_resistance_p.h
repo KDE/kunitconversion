@@ -9,10 +9,10 @@
 #ifndef ELECTRICALRESISTANCE_P_H
 #define ELECTRICALRESISTANCE_P_H
 
-#include "unitcategory_p.h"
-
 namespace KUnitConversion
 {
+class UnitCategory;
+
 namespace ElectricalResistance
 {
     UnitCategory makeCategory();

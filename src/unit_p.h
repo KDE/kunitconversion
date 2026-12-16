@@ -9,13 +9,13 @@
 #define KUNITCONVERSION_UNIT_P_H
 
 #include "unit.h"
-#include "unitcategory.h"
-#include "unitcategory_p.h"
 
 #include <KLocalizedString>
 
 namespace KUnitConversion
 {
+class UnitCategoryPrivate;
+
 class UnitPrivate : public QSharedData
 {
 public:

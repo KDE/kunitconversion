@@ -9,10 +9,10 @@
 #ifndef VOLTAGE_P_H
 #define VOLTAGE_P_H
 
-#include "unitcategory_p.h"
-
 namespace KUnitConversion
 {
+class UnitCategory;
+
 namespace Voltage
 {
     UnitCategory makeCategory();

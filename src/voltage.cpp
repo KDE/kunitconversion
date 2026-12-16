@@ -7,6 +7,7 @@
  */
 
 #include "unit_p.h"
+#include "unitcategory_p.h"
 #include "voltage_p.h"
 
 #include <KLocalizedString>

@@ -9,10 +9,10 @@
 #ifndef ELECTRICALCURRENT_P_H
 #define ELECTRICALCURRENT_P_H
 
-#include "unitcategory_p.h"
-
 namespace KUnitConversion
 {
+class UnitCategory;
+
 namespace ElectricalCurrent
 {
     UnitCategory makeCategory();

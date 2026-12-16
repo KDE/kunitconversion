@@ -8,10 +8,10 @@
 #ifndef ENERGY_P_H
 #define ENERGY_P_H
 
-#include "unitcategory_p.h"
-
 namespace KUnitConversion
 {
+class UnitCategory;
+
 namespace Energy
 {
     UnitCategory makeCategory();

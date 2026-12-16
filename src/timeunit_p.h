@@ -8,10 +8,10 @@
 #ifndef TIMEUNIT_P_H
 #define TIMEUNIT_P_H
 
-#include "unitcategory_p.h"
-
 namespace KUnitConversion
 {
+class UnitCategory;
+
 namespace Time
 {
     UnitCategory makeCategory();

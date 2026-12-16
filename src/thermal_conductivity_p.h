@@ -8,10 +8,10 @@
 #ifndef THERMALCONDUCTIVITY_P_H
 #define THERMALCONDUCTIVITY_P_H
 
-#include "unitcategory_p.h"
-
 namespace KUnitConversion
 {
+class UnitCategory;
+
 namespace ThermalConductivity
 {
     UnitCategory makeCategory();

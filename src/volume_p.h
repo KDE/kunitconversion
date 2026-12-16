@@ -8,10 +8,10 @@
 #ifndef VOLUME_P_H
 #define VOLUME_P_H
 
-#include "unitcategory_p.h"
-
 namespace KUnitConversion
 {
+class UnitCategory;
+
 namespace Volume
 {
     UnitCategory makeCategory();

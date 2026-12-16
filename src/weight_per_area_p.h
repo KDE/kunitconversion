@@ -10,10 +10,10 @@
 #ifndef WEIGHTPERAREA_P_H
 #define WEIGHTPERAREA_P_H
 
-#include "unitcategory_p.h"
-
 namespace KUnitConversion
 {
+class UnitCategory;
+
 namespace WeightPerArea
 {
     UnitCategory makeCategory();

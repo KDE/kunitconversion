@@ -6,10 +6,11 @@
 
 #include "binary_data_p.h"
 #include "unit_p.h"
+#include "unitcategory_p.h"
 
 #include <KLocalizedString>
 
-#include <math.h>
+#include <cmath>
 
 namespace KUnitConversion
 {
@@ -31,11 +32,11 @@ public:
 
     qreal toDefault(qreal value) const override
     {
-        return value * pow(2.0, m_multiplier);
+        return value * std::pow(2.0, m_multiplier);
     }
     qreal fromDefault(qreal value) const override
     {
-        return value / pow(2.0, m_multiplier);
+        return value / std::pow(2.0, m_multiplier);
     }
 };
 

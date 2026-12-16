@@ -8,10 +8,10 @@
 #ifndef ANGLE_P_H
 #define ANGLE_P_H
 
-#include "unitcategory_p.h"
-
 namespace KUnitConversion
 {
+class UnitCategory;
+
 namespace Angle
 {
     UnitCategory makeCategory();

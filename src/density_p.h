@@ -9,10 +9,10 @@
 #ifndef DENSITY_P_H
 #define DENSITY_P_H
 
-#include "unitcategory_p.h"
-
 namespace KUnitConversion
 {
+class UnitCategory;
+
 namespace Density
 {
     UnitCategory makeCategory();

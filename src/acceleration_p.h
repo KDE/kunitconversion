@@ -8,10 +8,10 @@
 #ifndef ACCELERATION_P_H
 #define ACCELERATION_P_H
 
-#include "unitcategory_p.h"
-
 namespace KUnitConversion
 {
+class UnitCategory;
+
 namespace Acceleration
 {
     UnitCategory makeCategory();

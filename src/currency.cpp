@@ -8,6 +8,7 @@
 #include "currency_p.h"
 #include "kunitconversion_debug.h"
 #include "unit_p.h"
+#include "unitcategory_p.h"
 #include "unitcategory.h"
 #include <KLocalizedString>
 #include <QDateTime>
@@ -22,7 +23,6 @@
 #include <QStandardPaths>
 #include <QXmlStreamReader>
 
-using namespace std::chrono_literals;
 
 namespace KUnitConversion
 {

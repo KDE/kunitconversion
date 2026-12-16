@@ -8,10 +8,10 @@
 #ifndef AREA_P_H
 #define AREA_P_H
 
-#include "unitcategory_p.h"
-
 namespace KUnitConversion
 {
+class UnitCategory;
+
 namespace Area
 {
     UnitCategory makeCategory();

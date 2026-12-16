@@ -8,10 +8,10 @@
 #ifndef POWER_P_H
 #define POWER_P_H
 
-#include "unitcategory_p.h"
-
 namespace KUnitConversion
 {
+class UnitCategory;
+
 namespace Power
 {
     UnitCategory makeCategory();

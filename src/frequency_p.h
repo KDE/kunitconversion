@@ -8,10 +8,10 @@
 #ifndef FREQUENCY_P_H
 #define FREQUENCY_P_H
 
-#include "unitcategory_p.h"
-
 namespace KUnitConversion
 {
+class UnitCategory;
+
 namespace Frequency
 {
     UnitCategory makeCategory();

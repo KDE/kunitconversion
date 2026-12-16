@@ -7,10 +7,10 @@
 #ifndef BINARY_DATA_P_H
 #define BINARY_DATA_P_H
 
-#include "unitcategory_p.h"
-
 namespace KUnitConversion
 {
+class UnitCategory;
+
 namespace BinaryData
 {
     UnitCategory makeCategory();
