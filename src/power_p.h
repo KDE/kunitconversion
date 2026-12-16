@@ -15,7 +15,7 @@ class UnitCategory;
 namespace Power
 {
     UnitCategory makeCategory();
-};
+}
 
 } // KUnitConversion namespace
 

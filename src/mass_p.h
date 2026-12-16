@@ -16,7 +16,7 @@ class UnitCategory;
 namespace Mass
 {
     UnitCategory makeCategory();
-};
+}
 
 } // KUnitConversion namespace
 

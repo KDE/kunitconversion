@@ -17,7 +17,7 @@ class UnitCategory;
 namespace WeightPerArea
 {
     UnitCategory makeCategory();
-};
+}
 
 } // KUnitConversion namespace
 

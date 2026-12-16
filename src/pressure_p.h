@@ -15,7 +15,7 @@ class UnitCategory;
 namespace Pressure
 {
     UnitCategory makeCategory();
-};
+}
 
 } // KUnitConversion namespace
 

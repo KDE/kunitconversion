@@ -16,7 +16,7 @@ class UnitCategory;
 namespace ElectricalResistance
 {
     UnitCategory makeCategory();
-};
+}
 
 } // KUnitConversion namespace
 

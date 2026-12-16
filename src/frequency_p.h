@@ -15,7 +15,7 @@ class UnitCategory;
 namespace Frequency
 {
     UnitCategory makeCategory();
-};
+}
 
 } // KUnitConversion namespace
 

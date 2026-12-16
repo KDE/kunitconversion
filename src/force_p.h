@@ -15,7 +15,7 @@ class UnitCategory;
 namespace Force
 {
     UnitCategory makeCategory();
-};
+}
 
 } // KUnitConversion namespace
 

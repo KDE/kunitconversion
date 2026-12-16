@@ -15,7 +15,7 @@ class UnitCategory;
 namespace Area
 {
     UnitCategory makeCategory();
-};
+}
 
 } // KUnitConversion namespace
 

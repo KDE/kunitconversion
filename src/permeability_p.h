@@ -14,7 +14,7 @@ class UnitCategory;
 namespace Permeability
 {
     UnitCategory makeCategory();
-};
+}
 
 } // KUnitConversion namespace
 

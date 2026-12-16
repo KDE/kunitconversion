@@ -15,7 +15,7 @@ class UnitCategory;
 namespace Time
 {
     UnitCategory makeCategory();
-};
+}
 
 } // KUnitConversion namespace
 

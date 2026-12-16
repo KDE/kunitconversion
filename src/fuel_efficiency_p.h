@@ -15,7 +15,7 @@ class UnitCategory;
 namespace FuelEfficiency
 {
     UnitCategory makeCategory();
-};
+}
 
 } // KUnitConversion namespace
 

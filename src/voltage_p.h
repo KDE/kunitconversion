@@ -16,7 +16,7 @@ class UnitCategory;
 namespace Voltage
 {
     UnitCategory makeCategory();
-};
+}
 
 } // KUnitConversion namespace
 

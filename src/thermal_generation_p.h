@@ -15,7 +15,7 @@ class UnitCategory;
 namespace ThermalGeneration
 {
     UnitCategory makeCategory();
-};
+}
 
 } // KUnitConversion namespace
 

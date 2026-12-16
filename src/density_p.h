@@ -16,7 +16,7 @@ class UnitCategory;
 namespace Density
 {
     UnitCategory makeCategory();
-};
+}
 
 } // KUnitConversion namespace
 

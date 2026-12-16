@@ -27,7 +27,7 @@ namespace Currency
      * @internal exported for unit tests only
      */
     KUNITCONVERSION_EXPORT QDateTime lastConversionTableUpdate();
-};
+}
 
 }
 

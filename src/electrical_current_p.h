@@ -16,7 +16,7 @@ class UnitCategory;
 namespace ElectricalCurrent
 {
     UnitCategory makeCategory();
-};
+}
 
 } // KUnitConversion namespace
 

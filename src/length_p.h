@@ -15,7 +15,7 @@ class UnitCategory;
 namespace Length
 {
     UnitCategory makeCategory();
-};
+}
 
 } // KUnitConversion namespace
 

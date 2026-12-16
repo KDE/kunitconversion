@@ -14,7 +14,7 @@ class UnitCategory;
 namespace BinaryData
 {
     UnitCategory makeCategory();
-};
+}
 
 } // KUnitConversion namespace
 

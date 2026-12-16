@@ -16,7 +16,7 @@ class UnitCategory;
 namespace ThermalFlux
 {
     UnitCategory makeCategory();
-};
+}
 
 } // KUnitConversion namespace
 

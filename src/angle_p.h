@@ -15,7 +15,7 @@ class UnitCategory;
 namespace Angle
 {
     UnitCategory makeCategory();
-};
+}
 
 } // KUnitConversion namespace
 

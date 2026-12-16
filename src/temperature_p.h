@@ -15,7 +15,7 @@ class UnitCategory;
 namespace Temperature
 {
     UnitCategory makeCategory();
-};
+}
 
 } // KUnitConversion namespace
 

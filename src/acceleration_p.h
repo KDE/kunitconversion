@@ -15,7 +15,7 @@ class UnitCategory;
 namespace Acceleration
 {
     UnitCategory makeCategory();
-};
+}
 
 } // KUnitConversion namespace
 

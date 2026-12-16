@@ -15,7 +15,7 @@ class UnitCategory;
 namespace ThermalConductivity
 {
     UnitCategory makeCategory();
-};
+}
 
 } // KUnitConversion namespace
 

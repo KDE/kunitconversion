@@ -15,7 +15,7 @@ class UnitCategory;
 namespace Energy
 {
     UnitCategory makeCategory();
-};
+}
 
 } // KUnitConversion namespace
 

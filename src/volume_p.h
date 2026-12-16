@@ -15,7 +15,7 @@ class UnitCategory;
 namespace Volume
 {
     UnitCategory makeCategory();
-};
+}
 
 } // KUnitConversion namespace
 
