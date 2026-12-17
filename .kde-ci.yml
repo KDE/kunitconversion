@@ -3,7 +3,6 @@ Dependencies:
    'require':
     'frameworks/extra-cmake-modules': '@same'
     'frameworks/ki18n': '@same'
-    'frameworks/kconfig': '@same'
 
 Options:
  test-before-installing: True
