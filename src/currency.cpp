@@ -700,7 +700,7 @@ UpdateJob* CurrencyCategoryPrivate::syncConversionTable(std::chrono::seconds upd
 
     qCDebug(LOG_KUNITCONVERSION) << "currency conversion table sync started";
     m_currentReply = nam()->get(QNetworkRequest(QUrl(QString::fromLatin1(URL))));
-    QObject::connect(m_currentReply, &QNetworkReply::finished, [this] {
+    QObject::connect(m_currentReply, &QNetworkReply::finished, m_currentReply, [this] {
         auto reply = m_currentReply;
         m_currentReply = nullptr;
         reply->deleteLater();
