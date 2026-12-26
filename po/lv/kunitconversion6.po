@@ -10,16 +10,16 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 12:26+0000\n"
-"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 25.08.2\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Lokalize 25.08.2\n"
 
 #: acceleration.cpp:18
 #, kde-format
@@ -8799,9 +8799,9 @@ msgstr "%1 centimetri"
 msgctxt "amount in units (integer)"
 msgid "%1 centimeter"
 msgid_plural "%1 centimeters"
-msgstr[0] "%1 centrimetrs"
-msgstr[1] "%1 centrimetri"
-msgstr[2] "%1 centrimetru"
+msgstr[0] "%1 centimetrs"
+msgstr[1] "%1 centimetri"
+msgstr[2] "%1 centimetru"
 
 #: length.cpp:156
 #, kde-format
@@ -17070,230 +17070,191 @@ msgstr[2] "%1 momme"
 #~ msgstr "ATS"
 
 #, fuzzy
-#~| msgid "francs"
 #~ msgctxt "unit description in lists"
 #~ msgid "belgian francs"
 #~ msgstr "franki"
 
 #, fuzzy
-#~| msgid "marks"
 #~ msgctxt "unit description in lists"
 #~ msgid "marks"
 #~ msgstr "markas"
 
 #, fuzzy
-#~| msgid "australian dollars"
 #~ msgctxt "amount in units (real)"
 #~ msgid "%1 italian liras"
 #~ msgstr "austrālijas dolāri"
 
 #, fuzzy
-#~| msgid "luxembourg"
 #~ msgctxt "unit description in lists"
 #~ msgid "luxembourgish francs"
 #~ msgstr "luksemburgas"
 
 #, fuzzy
-#~| msgid "dollars"
 #~ msgctxt "unit description in lists"
 #~ msgid "tolars"
 #~ msgstr "dolāri"
 
 #, fuzzy
-#~| msgid "cypriot pounds"
 #~ msgctxt "unit description in lists"
 #~ msgid "cypriot pounds"
 #~ msgstr "kipras mārciņas"
 
 #, fuzzy
-#~| msgid "maltese liras"
 #~ msgctxt "amount in units (real)"
 #~ msgid "%1 maltese liras"
 #~ msgstr "maltas liras"
 
 #, fuzzy
-#~| msgid "australian dollars"
 #~ msgctxt "unit description in lists"
 #~ msgid "united states dollars"
 #~ msgstr "austrālijas dolāri"
 
 #, fuzzy
-#~| msgid "yens"
 #~ msgctxt "amount in units (real)"
 #~ msgid "%1 yens"
 #~ msgstr "jēnas"
 
 #, fuzzy
-#~| msgid "leus"
 #~ msgctxt "unit description in lists"
 #~ msgid "levs"
 #~ msgstr "lejas"
 
 #, fuzzy
-#~| msgid "korunas"
 #~ msgctxt "unit description in lists"
 #~ msgid "czech korunas"
 #~ msgstr "kronas"
 
 #, fuzzy
-#~| msgid "danish krones"
 #~ msgctxt "amount in units (real)"
 #~ msgid "%1 danish krones"
 #~ msgstr "dāņu kronas"
 
 #, fuzzy
-#~| msgid "kroons"
 #~ msgctxt "unit description in lists"
 #~ msgid "kroons"
 #~ msgstr "kronas"
 
 #, fuzzy
-#~| msgid "pounds"
 #~ msgctxt "unit description in lists"
 #~ msgid "pounds sterling"
 #~ msgstr "mārciņa"
 
 #, fuzzy
-#~| msgid "litass"
 #~ msgctxt "unit description in lists"
 #~ msgid "litass"
 #~ msgstr "liti"
 
 #, fuzzy
-#~| msgid "litass"
 #~ msgctxt "amount in units (real)"
 #~ msgid "%1 litass"
 #~ msgstr "liti"
 
 #, fuzzy
-#~| msgid "latss"
 #~ msgctxt "unit description in lists"
 #~ msgid "latss"
 #~ msgstr "lati"
 
 #, fuzzy
-#~| msgid "latss"
 #~ msgctxt "amount in units (real)"
 #~ msgid "%1 latss"
 #~ msgstr "lati"
 
 #, fuzzy
-#~| msgid "zlotys"
 #~ msgctxt "unit description in lists"
 #~ msgid "zlotys"
 #~ msgstr "zloti"
 
 #, fuzzy
-#~| msgid "leus"
 #~ msgctxt "unit description in lists"
 #~ msgid "leus"
 #~ msgstr "lejas"
 
 #, fuzzy
-#~| msgid "kronas"
 #~ msgctxt "unit description in lists"
 #~ msgid "kronas"
 #~ msgstr "kronas"
 
 #, fuzzy
-#~| msgid "kronas"
 #~ msgctxt "amount in units (real)"
 #~ msgid "%1 kronas"
 #~ msgstr "kronas"
 
 #, fuzzy
-#~| msgid "norwegian krones"
 #~ msgctxt "unit description in lists"
 #~ msgid "norwegian krones"
 #~ msgstr "norvēģijas kronas"
 
 #, fuzzy
-#~| msgid "norwegian krones"
 #~ msgctxt "amount in units (real)"
 #~ msgid "%1 norwegian krones"
 #~ msgstr "norvēģijas kronas"
 
 #, fuzzy
-#~| msgid "kunas"
 #~ msgctxt "unit description in lists"
 #~ msgid "kunas"
 #~ msgstr "hunnas"
 
 #, fuzzy
-#~| msgid "kunas"
 #~ msgctxt "amount in units (real)"
 #~ msgid "%1 kunas"
 #~ msgstr "hunnas"
 
 #, fuzzy
-#~| msgid "roubles"
 #~ msgctxt "unit description in lists"
 #~ msgid "roubles"
 #~ msgstr "rubļi"
 
 #, fuzzy
-#~| msgid "maltese liras"
 #~ msgctxt "unit description in lists"
 #~ msgid "turkish liras"
 #~ msgstr "maltas liras"
 
 #, fuzzy
-#~| msgid "maltese liras"
 #~ msgctxt "amount in units (real)"
 #~ msgid "%1 turkish liras"
 #~ msgstr "maltas liras"
 
 #, fuzzy
-#~| msgid "canadian dollars"
 #~ msgctxt "unit description in lists"
 #~ msgid "canadian dollars"
 #~ msgstr "kanādas dolāri"
 
 #, fuzzy
-#~| msgid "yuans"
 #~ msgctxt "amount in units (real)"
 #~ msgid "%1 yuans"
 #~ msgstr "juaņi"
 
 #, fuzzy
-#~| msgid "hong kong dollars"
 #~ msgctxt "unit description in lists"
 #~ msgid "hong kong dollars"
 #~ msgstr "honkongas dolāri"
 
 #, fuzzy
-#~| msgid "mexican pesos"
 #~ msgctxt "unit description in lists"
 #~ msgid "mexican pesos"
 #~ msgstr "meksikas peso"
 
 #, fuzzy
-#~| msgid "new zealand dollars"
 #~ msgctxt "unit description in lists"
 #~ msgid "new zealand dollars"
 #~ msgstr "jaunzēlandes dolāri"
 
 #, fuzzy
-#~| msgid "singapore dollars"
 #~ msgctxt "unit description in lists"
 #~ msgid "singapore dollars"
 #~ msgstr "singapūras dolāri"
 
 #, fuzzy
-#~| msgctxt "length unit"
-#~| msgid "inches"
 #~ msgctxt "amount in units (real)"
 #~ msgid "%1 Rankines"
 #~ msgstr "collas"
 
 #, fuzzy
-#~| msgid "liras"
 #~ msgctxt "amount in units (real)"
 #~ msgid "%1 liras"
 #~ msgstr "liras"
 
 #, fuzzy
-#~| msgid "lira"
 #~ msgctxt "amount in units (integer)"
 #~ msgid "%1 lira"
 #~ msgid_plural "%1 liras"
@@ -17302,13 +17263,11 @@ msgstr[2] "%1 momme"
 #~ msgstr[2] "lira"
 
 #, fuzzy
-#~| msgid "dollars"
 #~ msgctxt "amount in units (real)"
 #~ msgid "%1 dollars"
 #~ msgstr "dolāri"
 
 #, fuzzy
-#~| msgid "dollar"
 #~ msgctxt "amount in units (integer)"
 #~ msgid "%1 dollar"
 #~ msgid_plural "%1 dollars"
@@ -17321,7 +17280,6 @@ msgstr[2] "%1 momme"
 #
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 #, fuzzy
-#~| msgid ""
 #~ msgctxt "time unit symbol"
 #~ msgid ""
 #~ msgstr ""
