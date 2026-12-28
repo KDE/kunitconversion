@@ -53,7 +53,7 @@ void CategoryTest::testConvert()
 
 void CategoryTest::testInvalid()
 {
-    UnitCategory cg = c.category(CategoryId(99999));
+    UnitCategory cg = c.category(CategoryId(-1));
     QCOMPARE(cg.name(), QString());
     cg = c.category(QStringLiteral("don't exist"));
     QCOMPARE(cg.name(), QString());

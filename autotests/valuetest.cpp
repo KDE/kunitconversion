@@ -56,7 +56,7 @@ void ValueTest::testConvertEnergy()
 
 void ValueTest::testInvalid()
 {
-    v1 = v1.convertTo(UnitId(99999));
+    v1 = v1.convertTo(UnitId(-1));
     QCOMPARE(v1.number(), 0.0);
     QCOMPARE(v1.toSymbolString(), QLatin1String(""));
     v2 = v2.convertTo(QStringLiteral("don't exist"));
