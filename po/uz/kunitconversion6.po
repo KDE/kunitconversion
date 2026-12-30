@@ -6427,7 +6427,7 @@ msgstr[1] "%1 vatt-soat"
 #: force.cpp:18
 #, kde-format
 msgid "Force"
-msgstr "Majburiy"
+msgstr "Kuç"
 
 #: force.cpp:20
 #, kde-format
@@ -12280,7 +12280,7 @@ msgstr "°N"
 #, kde-format
 msgctxt "unit description in lists"
 msgid "Newton"
-msgstr "Newton"
+msgstr "Nyuton"
 
 #: temperature.cpp:239
 #, kde-format
@@ -14560,7 +14560,7 @@ msgstr[1] "%1 statvolt"
 #: volume.cpp:19
 #, kde-format
 msgid "Volume"
-msgstr "Tovuş"
+msgstr "Hajm"
 
 #: volume.cpp:21
 #, kde-format
